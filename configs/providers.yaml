@@ -1,0 +1,53 @@
+# DocForge Model Provider Configuration
+# All providers use an OpenAI-compatible API surface (openai.OpenAI / httpx)
+# so extractors can switch between cloud APIs and on-premise vLLM/Ollama servers.
+
+default_provider: local_vllm
+
+defaults:
+  temperature: 0.0
+  max_tokens: 2048
+  timeout_s: 120
+  max_retries: 3
+  retry_backoff_s: 2.0
+
+providers:
+  local_vllm:
+    description: "On-premise GPU inference via vLLM OpenAI-compatible server"
+    base_url: "${VLLM_BASE_URL:-http://localhost:8000/v1}"
+    api_key_env: "VLLM_API_KEY"          # optional; defaults to 'EMPTY' for local servers
+    api_key_fallback: "EMPTY"
+    default_model: "Qwen/Qwen2.5-14B-Instruct"
+    vlm_model: "Qwen/Qwen2.5-VL-7B-Instruct"
+    supports_structured_outputs: true
+    supports_vision: true
+    extra_body:
+      guided_decoding_backend: "xgrammar"
+
+  local_ollama:
+    description: "Local CPU/GPU inference via Ollama OpenAI-compatible endpoint"
+    base_url: "${OLLAMA_BASE_URL:-http://localhost:11434/v1}"
+    api_key_env: "OLLAMA_API_KEY"
+    api_key_fallback: "ollama"
+    default_model: "qwen2.5:14b"
+    vlm_model: "qwen2.5vl:7b"
+    supports_structured_outputs: true
+    supports_vision: true
+
+  cloud_openai:
+    description: "OpenAI Cloud API"
+    base_url: "https://api.openai.com/v1"
+    api_key_env: "OPENAI_API_KEY"
+    default_model: "gpt-4o-mini"
+    vlm_model: "gpt-4o"
+    supports_structured_outputs: true
+    supports_vision: true
+
+  cloud_openrouter:
+    description: "OpenRouter unified cloud gateway (OpenAI-compatible)"
+    base_url: "https://openrouter.ai/api/v1"
+    api_key_env: "OPENROUTER_API_KEY"
+    default_model: "qwen/qwen-2.5-72b-instruct"
+    vlm_model: "google/gemini-2.0-flash-001"
+    supports_structured_outputs: true
+    supports_vision: true

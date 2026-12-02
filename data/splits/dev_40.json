@@ -1,0 +1,2726 @@
+{
+  "metadata": {
+    "split": "dev_40",
+    "seed": 42,
+    "num_contracts": 40,
+    "source_csv": "data/raw/master_clauses.csv",
+    "categories": [
+      "Document Name",
+      "Parties",
+      "Agreement Date",
+      "Effective Date",
+      "Expiration Date",
+      "Governing Law",
+      "Renewal Term",
+      "Notice Period To Terminate Renewal",
+      "Termination For Convenience",
+      "Cap On Liability"
+    ],
+    "category_prevalence": {
+      "Document Name": {
+        "count": 40,
+        "rate": 1.0
+      },
+      "Parties": {
+        "count": 40,
+        "rate": 1.0
+      },
+      "Agreement Date": {
+        "count": 38,
+        "rate": 0.95
+      },
+      "Effective Date": {
+        "count": 31,
+        "rate": 0.775
+      },
+      "Expiration Date": {
+        "count": 33,
+        "rate": 0.825
+      },
+      "Governing Law": {
+        "count": 34,
+        "rate": 0.85
+      },
+      "Renewal Term": {
+        "count": 14,
+        "rate": 0.35
+      },
+      "Notice Period To Terminate Renewal": {
+        "count": 9,
+        "rate": 0.225
+      },
+      "Termination For Convenience": {
+        "count": 14,
+        "rate": 0.35
+      },
+      "Cap On Liability": {
+        "count": 22,
+        "rate": 0.55
+      }
+    }
+  },
+  "contracts": [
+    {
+      "contract_id": "AMBASSADOREYEWEARGROUPINC_11_17_1997-EX-10.28-ENDORSEMENT AGREEMENT",
+      "filename": "AMBASSADOREYEWEARGROUPINC_11_17_1997-EX-10.28-ENDORSEMENT AGREEMENT.PDF",
+      "txt_path": "data/raw/full_contract_txt/AMBASSADOREYEWEARGROUPINC_11_17_1997-EX-10.28-ENDORSEMENT AGREEMENT.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_III/Endorsement Agreement/AMBASSADOREYEWEARGROUPINC_11_17_1997-EX-10.28-ENDORSEMENT AGREEMENT.PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "Endorsement Agreement"
+          ],
+          "answer": "Endorsement Agreement"
+        },
+        "Parties": {
+          "spans": [
+            "The Sterling/Winters Co.",
+            "KI Inc.",
+            "KI",
+            "Diplomat",
+            "Kathy Ireland",
+            "SW",
+            "Diplomat Ambassador Eyewear Group",
+            "Kathy Ireland, Inc."
+          ],
+          "answer": "Kathy Ireland, Inc. (\"KI Inc.\"); Kathy Ireland (\"KI\"); The Sterling/Winters Co. (\"SW\"); Diplomat Ambassador Eyewear Group (\"Diplomat\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "August 24, 1995"
+          ],
+          "answer": "8/24/95"
+        },
+        "Effective Date": {
+          "spans": [
+            "August 1, 1995"
+          ],
+          "answer": "8/1/95"
+        },
+        "Expiration Date": {
+          "spans": [
+            "The term of the license hereby granted shall commence August 1, 1995 and continue until January 30, 2000, unless sooner terminated in the manner provided in the immediately succeeding sentence or as otherwise provided in this Agreement."
+          ],
+          "answer": "1/30/00"
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement shall be governed by and       construed in accordance with the laws of the State of California without       regard to conflict of law principles."
+          ],
+          "answer": "California"
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [],
+          "answer": "No"
+        }
+      }
+    },
+    {
+      "contract_id": "ATENTOSA_07_06_2020-EX-99.1-JOINT FILING AGREEMENT",
+      "filename": "ATENTOSA_07_06_2020-EX-99.1-JOINT FILING AGREEMENT.PDF",
+      "txt_path": "data/raw/full_contract_txt/ATENTOSA_07_06_2020-EX-99.1-JOINT FILING AGREEMENT.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_III/Joint Venture _ Filing/ATENTOSA_07_06_2020-EX-99.1-JOINT FILING AGREEMENT.PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "JOINT FILING AGREEMENT"
+          ],
+          "answer": "JOINT FILING AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "HPS MEZZANINE PARTNERS II GP, L.P.",
+            "MEZZANINE PARTNERS II OFFSHORE LUX S.\u00c0 R.L II",
+            "HPS MEZZANINE PARTNERS II, LLC",
+            "MEZZANINE PARTNERS II ONSHORE LUX S.\u00c0 R.L",
+            "MEZZANINE PARTNERS II OFFSHORE LUX S.\u00c0 R.L",
+            "HPS INVESTMENT PARTNERS, LLC",
+            "MEZZANINE PARTNERS II ONSHORE LUX S.\u00c0 R.L II",
+            "MEZZANINE PARTNERS II, L.P.",
+            "MEZZANINE PARTNERS - OFFSHORE INVESTMENT MASTER FUND II, L.P.",
+            "HPS MEZZANINE PARTNERS II OFFSHORE GP, L.P."
+          ],
+          "answer": "HPS INVESTMENT PARTNERS, LCC; HPS MEZZANINE PARTNERS II, LLC; HPS MEZZANINE PARTNERS II OFFSHORE GP, L.P.; MEZZANINE PARTNERS - OFFSHORE INVESTMENT MASTER FUND II, L.P.; MEZZANINE PARTNERS II OFFSHORE LUX S.\u00c0 R.L; MEZZANINE PARTNERS II OFFSHORE LUX S.\u00c0 R.L II; HPS MEZZANINE PARTNERS II GP, L.P.; MEZZANINE PARTNERS II, L.P.; MEZZANINE PARTNERS II ONSHORE LUX S.\u00c0 R.L; MEZZANINE PARTNERS II ONSHORE LUX S.\u00c0 R.L II"
+        },
+        "Agreement Date": {
+          "spans": [
+            "July 6, 2020"
+          ],
+          "answer": "7/6/20"
+        },
+        "Effective Date": {
+          "spans": [],
+          "answer": ""
+        },
+        "Expiration Date": {
+          "spans": [],
+          "answer": ""
+        },
+        "Governing Law": {
+          "spans": [],
+          "answer": ""
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [],
+          "answer": "No"
+        }
+      }
+    },
+    {
+      "contract_id": "AURASYSTEMSINC_06_16_2010-EX-10.25-STRATEGIC ALLIANCE AGREEMENT",
+      "filename": "AURASYSTEMSINC_06_16_2010-EX-10.25-STRATEGIC ALLIANCE AGREEMENT.PDF",
+      "txt_path": "data/raw/full_contract_txt/AURASYSTEMSINC_06_16_2010-EX-10.25-STRATEGIC ALLIANCE AGREEMENT.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_III/Strategic Alliance/AURASYSTEMSINC_06_16_2010-EX-10.25-STRATEGIC ALLIANCE AGREEMENT.PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "STRATEGIC ALLIANCE AGREEMENT"
+          ],
+          "answer": "STRATEGIC ALLIANCE AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "AURA  SYSTEMS INC.",
+            "(collectively the \"Parties\")",
+            "ZANOTTI EAST INC.",
+            "Aura",
+            "Zanotti"
+          ],
+          "answer": "AURA SYSTEMS INC. (\"Aura\"); ZANOTTI EAST INC. (\"Zanotti\") (collectively the \u201cParties\u201d)"
+        },
+        "Agreement Date": {
+          "spans": [
+            "March 18, 2010"
+          ],
+          "answer": "3/18/10"
+        },
+        "Effective Date": {
+          "spans": [
+            "March 18, 2010"
+          ],
+          "answer": "3/18/10"
+        },
+        "Expiration Date": {
+          "spans": [
+            "This Agreement shall be for a period of five (5) years commencing upon the Effective Date hereof unless sooner terminated in  accordance with this Agreement (the \"Initial Term\")."
+          ],
+          "answer": "3/18/15"
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement is deemed made and entered into in the State of California and shall be construed, enforced and performed in  accordance with the laws of the State of California, without reference, to choice of law."
+          ],
+          "answer": "California"
+        },
+        "Renewal Term": {
+          "spans": [
+            "Unless terminated prior to the natural expiration of the Initial Term, upon the expiry of the  Initial Term this Agreement shall automatically renew for successive terms of the same duration, unless either party gives written notice to the  other of such party's desire not to renew not less than ninety (90) days prior to the date of the expiration of the Initial Term or any\n\n\n\n\n\n\n\n\n\n  successive term thereafter."
+          ],
+          "answer": "successive 5 years"
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [
+            "Unless terminated prior to the natural expiration of the Initial Term, upon the expiry of the  Initial Term this Agreement shall automatically renew for successive terms of the same duration, unless either party gives written notice to the  other of such party's desire not to renew not less than ninety (90) days prior to the date of the expiration of the Initial Term or any\n\n\n\n\n\n\n\n\n\n  successive term thereafter."
+          ],
+          "answer": "90 days"
+        },
+        "Termination For Convenience": {
+          "spans": [
+            "Notwithstanding Section 7.1 above, this Agreement may be terminated upon the occurrence of any of the following events:<omitted>(d) By either party hereto upon sixty (60) days prior written notice to the other party hereto;"
+          ],
+          "answer": "Yes"
+        },
+        "Cap On Liability": {
+          "spans": [
+            "NEITHER PARTY SHALL NOT BE LIABLE TO THE OTHER FOR ANY DAMAGES, LOSSES OR EXPENSES RESULTING FROM ANY  TERMINATION OR EXPIRATION OF THIS AGREEMENT ARISING FROM ANY CLAIMS ASSERTED WHICH ARE BASED UPON  LOSS OF GOODWILL, PROSPECTIVE PROFITS OR ANTICIPATED ORDERS, OR ON ACCOUNT OF ANY EXPENDITURES,  INVESTMENTS, LEASES OR COMMITMENTS MADE BY SUCH PARTY;",
+            "IN NO EVENT SHALL EITHER PARTY BE LIABLE TO THE OTHER PARTY FOR ANY SPECIAL,  CONSEQUENTIAL OR INDIRECT DAMAGES, HOWEVER CAUSED."
+          ],
+          "answer": "Yes"
+        }
+      }
+    },
+    {
+      "contract_id": "ArmstrongFlooringInc_20190107_8-K_EX-10.2_11471795_EX-10.2_Intellectual Property Agreement",
+      "filename": "ArmstrongFlooringInc_20190107_8-K_EX-10.2_11471795_EX-10.2_Intellectual Property Agreement.pdf",
+      "txt_path": "data/raw/full_contract_txt/ArmstrongFlooringInc_20190107_8-K_EX-10.2_11471795_EX-10.2_Intellectual Property Agreement.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_I/IP/ArmstrongFlooringInc_20190107_8-K_EX-10.2_11471795_EX-10.2_Intellectual Property Agreement.pdf",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "INTELLECTUAL PROPERTY AGREEMENT"
+          ],
+          "answer": "INTELLECTUAL PROPERTY AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "Armstrong Flooring, Inc.",
+            "Buyer",
+            "\"Licensing\" and together with Seller, \"Arizona\")",
+            "AHF Holding, Inc.",
+            "AFI Licensing LLC",
+            "Seller",
+            "formerly known as Tarzan HoldCo, Inc.)",
+            "Armstrong Hardwood Flooring Company",
+            "each of Arizona on the one hand and the Buyer Entities on the other hand, a \"Party\" and collectively, the \"Parties\").",
+            "(the \"Company\" and together with Buyer the \"Buyer Entities\""
+          ],
+          "answer": "Armstrong Flooring, Inc. (\"Seller\"); AFI Licensing LLC, (\"Licensing\" and together with Seller, \"Arizona\"); AHF Holding, Inc. (formerly known as Tarzan HoldCo, Inc.)(\"Buyer\"); Armstrong Hardwood Flooring Company (\"Company\"and together with Buyer the \"Buyer Entities\")(each of Arizona and the Buyer Entities, a \"Party\" and collectively, the \"Parties\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "December 31, 2018"
+          ],
+          "answer": "12/31/18"
+        },
+        "Effective Date": {
+          "spans": [
+            "December 31, 2018"
+          ],
+          "answer": "12/31/18"
+        },
+        "Expiration Date": {
+          "spans": [
+            "Unless earlier terminated pursuant to the provisions hereof, the term of this Agreement and the licenses and other grants of rights (and related obligations) under this Agreement shall (i) with respect to the Arizona Licensed Trademarks, be for the Arizona Trademark License Term, (ii) with respect to the Diamond Licensed Trademarks, be for the Diamond Trademark License Term, (iii) with respect to the Phase- Out Marks, be for the term set forth in Section 6.6, and (iv) with respect to Copyrights, Know-How and Patents, be in perpetuity."
+          ],
+          "answer": "Perpetual"
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement shall be governed by the laws of the State of Delaware, its rules of conflict of laws notwithstanding."
+          ],
+          "answer": "Delaware"
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [],
+          "answer": "No"
+        }
+      }
+    },
+    {
+      "contract_id": "BANUESTRAFINANCIALCORP_09_08_2006-EX-10.16-AGENCY AGREEMENT",
+      "filename": "BANUESTRAFINANCIALCORP_09_08_2006-EX-10.16-AGENCY AGREEMENT.PDF",
+      "txt_path": "data/raw/full_contract_txt/BANUESTRAFINANCIALCORP_09_08_2006-EX-10.16-AGENCY AGREEMENT.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_III/Agency Agreements/BANUESTRAFINANCIALCORP_09_08_2006-EX-10.16-AGENCY AGREEMENT.PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "AGENCY AGREEMENT"
+          ],
+          "answer": "AGENCY AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "El Banco Financial Corporation",
+            "Agent",
+            "sales agent",
+            "\"Agent\" or \"you\"",
+            "Company"
+          ],
+          "answer": "El Banco Financial Corporation (the \"Company\"); sales agent (the \"Agent\" or \"you\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            ", 2006"
+          ],
+          "answer": "[]/[]/2006"
+        },
+        "Effective Date": {
+          "spans": [
+            ", 2006"
+          ],
+          "answer": "[]/[]/2006"
+        },
+        "Expiration Date": {
+          "spans": [
+            "This Agreement shall become effective on the date hereof and shall terminate upon the termination of the Offering."
+          ],
+          "answer": ""
+        },
+        "Governing Law": {
+          "spans": [
+            "THIS AGREEMENT IS TO BE CONSTRUED IN ACCORDANCE WITH AND GOVERNED BY THE LAWS OF THE STATE OF GEORGIA (WITHOUT REGARD TO THOSE LAWS RELATING TO CHOICE OF LAW) APPLYING TO CONTRACTS ENTERED INTO AND TO BE PERFORMED WITHIN THE STATE OF GEORGIA."
+          ],
+          "answer": "Georgia"
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [],
+          "answer": "No"
+        }
+      }
+    },
+    {
+      "contract_id": "BERKELEYLIGHTS,INC_06_26_2020-EX-10.12-COLLABORATION AGREEMENT",
+      "filename": "BERKELEYLIGHTS,INC_06_26_2020-EX-10.12-COLLABORATION AGREEMENT.PDF",
+      "txt_path": "data/raw/full_contract_txt/BERKELEYLIGHTS,INC_06_26_2020-EX-10.12-COLLABORATION AGREEMENT.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_II/Collaboration/BERKELEYLIGHTS,INC_06_26_2020-EX-10.12-COLLABORATION AGREEMENT.PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "COLLABORATION AGREEMENT"
+          ],
+          "answer": "COLLABORATION AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "BLI",
+            "Ginkgo Bioworks, Inc.",
+            "Ginkgo",
+            "Berkeley Lights, Inc.",
+            "Ginkgo and BLI may each be referred to herein as a \"Party\" or, collectively, as the \"Parties.\""
+          ],
+          "answer": "Ginkgo Bioworks, Inc. (\"Ginko\"); Berkely Lights, Inc. (\"BLI\"); Gingko and BLI (\"Party\", collectively as the \"Parties\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "September 13th, 2019"
+          ],
+          "answer": "9/13/19"
+        },
+        "Effective Date": {
+          "spans": [
+            "September 13th, 2019"
+          ],
+          "answer": "9/13/19"
+        },
+        "Expiration Date": {
+          "spans": [
+            "\"Intended End of Term\" means the later of (a) the seventh (7th) anniversary of the Effective Date and (b) the date determined to be the \"Intended End of Term\" under Section 7.2.2(d) (Effects of Tolling).<omitted>This Agreement shall commence on the Effective Date and, unless sooner terminated in accordance with its terms, including by Ginkgo pursuant to Section 7.3 (Buy-Down Election) or extended by the mutual written agreement of the Parties, shall continue until the Intended End of Term (such time period, as may be extended pursuant to this Section 13.3.1 (Term - General), the \"Term\"); provided that, if,<omitted>at the expiration of the Intended End of Term, Ginkgo has paid the Minimum Cumulative Purchase Commitment, but will not have paid to BLI the Full Purchase Target, then the Term of this Agreement shall automatically extend for an additional [***] ([***]) year period from the date of the expiration of the then-Intended End of Term so that, among other things, BLI may potentially receive the benefit of the Full Purchase Target and Ginkgo may receive the continuing benefit of royalty-free licenses."
+          ],
+          "answer": "9/13/26"
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement will be construed and interpreted in accordance with the laws of the State of Delaware, without regard to any choice of law provision."
+          ],
+          "answer": "Delaware"
+        },
+        "Renewal Term": {
+          "spans": [
+            "This Agreement shall commence on the Effective Date and, unless sooner terminated in accordance with its terms, including by Ginkgo pursuant to Section 7.3 (Buy-Down Election) or extended by the mutual written agreement of the Parties, shall continue until the Intended End of Term (such time period, as may be extended pursuant to this Section 13.3.1 (Term - General), the \"Term\"); provided that, if,<omitted>at the expiration of the Intended End of Term, Ginkgo has paid the Minimum Cumulative Purchase Commitment, but will not have paid to BLI the Full Purchase Target, then the Term of this Agreement shall automatically extend for an additional [***] ([***]) year period from the date of the expiration of the then-Intended End of Term so that, among other things, BLI may potentially receive the benefit of the Full Purchase Target and Ginkgo may receive the continuing benefit of royalty-free licenses."
+          ],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [
+            "With respect to Beacon Optofluidic Machines (including related Hardware and Software), Consumables and Services for which Ginkgo has placed a Purchase Order pursuant to this Agreement, the Parties agree to the BLI Terms and Conditions that apply with respect to Beacon Optofluidic Machines (including related Hardware and Software), Consumables and Services, unless, notwithstanding anything to the contrary set forth in the BLI Terms and Conditions (including any language regarding the treatment of additional or different terms set forth therein), a term in such BLI Terms and Conditions is inconsistent with a term in this Agreement, in which case this Agreement shall control, including as follows:<omitted>4.1.9 Ginkgo may elect, at any time in its sole discretion, to terminate the Software License Agreement that comprises part of the BLI Terms and Conditions and, upon such termination, Ginkgo's right to use such underlying Software shall term"
+          ],
+          "answer": "Yes"
+        },
+        "Cap On Liability": {
+          "spans": [
+            "TO THE GREATEST EXTENT PERMITTED UNDER APPLICABLE LAW, IN NO EVENT WILL A PARTY'S AGGREGATE LIABILITY (ABOVE AMOUNTS ACTUALLY PAID OR REIMBURSED BY SUCH PARTY'S INSURER (TO THE EXTENT NOT SELF-INSURED)) FOR A CLAIM ARISING OUT OF OR RELATED TO THIS AGREEMENT UNDER ANY LEGAL OR EQUITABLE THEORY, INCLUDING BREACH OF CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY, AND OTHERWISE EXCEED [***], EXCEPT THAT (A) SUCH LIMITATION SHALL NOT APPLY TO (I) A PARTY'S BREACH OF ARTICLE 10 (CONFIDENTIALITY), [***], (V) A PARTY'S FRAUD, GROSS NEGLIGENCE OR WILLFUL MISCONDUCT OR (VI) A PARTY'S INDEMNIFICATION OBLIGATIONS UNDER ARTICLE 12 (INDEMNIFICATION; INSURANCE) AND (B) SUCH LIMITATION ON LIABILITY SHALL NOT INCLUDE ANY AMOUNTS ACCRUED AND ACTUALLY OWED PURSUANT TO THE TERMS OF THIS AGREEMENT.",
+            "EXCEPT TO THE EXTENT ARISING (A) FROM A PARTY'S BREACH OF ARTICLE 10 (CONFIDENTIALITY), (B) [***] (E) FROM A PARTY'S FRAUD, GROSS NEGLIGENCE OR WILLFUL MISCONDUCT OR (F) IN CONNECTION WITH A PARTY'S INDEMNIFICATION OBLIGATIONS UNDER ARTICLE 12 (INDEMNIFICATION; INSURANCE), IN NO EVENT WILL EITHER PARTY BE LIABLE TO THE OTHER PARTY FOR ANY LOST PROFITS, INDIRECT, SPECIAL, INCIDENTAL, EXEMPLARY OR CONSEQUENTIAL DAMAGES OF ANY KIND ARISING OUT OF OR IN CONNECTION WITH THIS AGREEMENT, HOWEVER CAUSED AND ON<omitted>ANY THEORY OF LIABILITY (WHETHER IN CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY OR OTHERWISE). THE LIMITATIONS SET FORTH IN THIS SECTION WILL APPLY EVEN IF A PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES, AND NOTWITHSTANDING ANY FAILURE OF ESSENTIAL PURPOSE OF ANY LIMITED REMEDY."
+          ],
+          "answer": "Yes"
+        }
+      }
+    },
+    {
+      "contract_id": "CoherusBiosciencesInc_20200227_10-K_EX-10.29_12021376_EX-10.29_Development Agreement",
+      "filename": "CoherusBiosciencesInc_20200227_10-K_EX-10.29_12021376_EX-10.29_Development Agreement.pdf",
+      "txt_path": "data/raw/full_contract_txt/CoherusBiosciencesInc_20200227_10-K_EX-10.29_12021376_EX-10.29_Development Agreement.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_I/Development/CoherusBiosciencesInc_20200227_10-K_EX-10.29_12021376_EX-10.29_Development Agreement.pdf",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "LICENSE AND DEVELOPMENT AGREEMENT"
+          ],
+          "answer": "LICENSE AND DEVELOPMENT AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "Licensee",
+            "Coherus BioSciences, Inc.",
+            "Bioeq",
+            "Bioeq IP AG"
+          ],
+          "answer": "Bioeq IP, AG (\"Bioeq\"); Coherus BioSciences, Inc. (\"Licensee\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "Nov. 02, 2019"
+          ],
+          "answer": "11/2/19"
+        },
+        "Effective Date": {
+          "spans": [
+            "Nov. 02, 2019"
+          ],
+          "answer": "11/2/19"
+        },
+        "Expiration Date": {
+          "spans": [
+            "Except as otherwise specified in this Agreement, the Parties' respective rights and obligations under this Agreement shall commence on the Effective Date and shall remain in full force for ten (10) years after the First Commercial Sale of the first Licensed Product, and shall thereafter automatically renew for an unlimited period of time unless otherwise terminated in accordance with Section 15.2."
+          ],
+          "answer": ""
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement shall be governed by and construed in accordance with the laws of [***], without regard to the conflicts of law principles thereof, and [***]."
+          ],
+          "answer": "[]"
+        },
+        "Renewal Term": {
+          "spans": [
+            "Except as otherwise specified in this Agreement, the Parties' respective rights and obligations under this Agreement shall commence on the Effective Date and shall remain in full force for ten (10) years after the First Commercial Sale of the first Licensed Product, and shall thereafter automatically renew for an unlimited period of time unless otherwise terminated in accordance with Section 15.2."
+          ],
+          "answer": "perpetual"
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [
+            "Licensee may terminate this Agreement for convenience upon eighteen (18) months' advance written notice to Bioeq; provided, however, that any such termination for convenience shall not become effective prior to twelve (12) months after the First Commercial Sale of the first Licensed Product."
+          ],
+          "answer": "Yes"
+        },
+        "Cap On Liability": {
+          "spans": [
+            "Except for a breach of Section 11 (\"Confidentiality\"), and without limiting a Party's indemnification obligations hereunder, in no event shall either Party be liable to the other Party in any manner for any special, non- compensatory, consequential, indirect, incidental, statutory or punitive damages of any kind, including lost profits and lost revenue, regardless of the form of action, whether in contract, tort, product liability or otherwise, even if informed of or aware of the possibility of any such damages in advance, except to the extent that such limitation of liability is contrary to the Applicable Law or any such special, non-compensatory, consequential, indirect, incidental, statutory or punitive damages have been awarded to a Third Party under a Third Party Claim."
+          ],
+          "answer": "Yes"
+        }
+      }
+    },
+    {
+      "contract_id": "ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMENT",
+      "filename": "ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMENT.PDF",
+      "txt_path": "data/raw/full_contract_txt/ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMENT.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_I/Strategic Alliance/ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMENT.PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "STRATEGIC ALLIANCE AGREEMENT"
+          ],
+          "answer": "STRATEGIC ALLIANCE AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "Dialog Semiconductor (UK) Ltd.",
+            "Energous Corporation",
+            "ENERGOUS",
+            "DIALOG"
+          ],
+          "answer": "Dialog Semiconductor (UK) Ltd. (\u201cDIALOG\u201d); Energous Corporation (\u201cENERGOUS\u201d)"
+        },
+        "Agreement Date": {
+          "spans": [
+            "November 6, 2016"
+          ],
+          "answer": "11/6/16"
+        },
+        "Effective Date": {
+          "spans": [
+            "November 6, 2016"
+          ],
+          "answer": "11/6/16"
+        },
+        "Expiration Date": {
+          "spans": [
+            "Unless earlier terminated as provided herein, this Agreement continues in effect for an initial term of seven (7) years (\"Initial Term\") and will automatically renew for one or more annual periods after the Initial Term (each a \"Renewal Term\") unless either party gives notice of non-renewal at least one hundred eighty (180) days prior to the beginning of any Renewal Term."
+          ],
+          "answer": "11/6/23"
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement will be governed by and construed in accordance with the laws of the State of California, exclusive of conflict of laws principles.",
+            "This Letter of Authorization will be governed by and construed in accordance with the laws of California, excluding its conflict of laws provisions, and be subject to the non-exclusive jurisdiction of the California courts."
+          ],
+          "answer": "California"
+        },
+        "Renewal Term": {
+          "spans": [
+            "Unless earlier terminated as provided herein, this Agreement continues in effect for an initial term of seven (7) years (\"Initial Term\") and will automatically renew for one or more annual periods after the Initial Term (each a \"Renewal Term\") unless either party gives notice of non-renewal at least one hundred eighty (180) days prior to the beginning of any Renewal Term."
+          ],
+          "answer": "successive 1 year"
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [
+            "Unless earlier terminated as provided herein, this Agreement continues in effect for an initial term of seven (7) years (\"Initial Term\") and will automatically renew for one or more annual periods after the Initial Term (each a \"Renewal Term\") unless either party gives notice of non-renewal at least one hundred eighty (180) days prior to the beginning of any Renewal Term."
+          ],
+          "answer": "180 days"
+        },
+        "Termination For Convenience": {
+          "spans": [
+            "ENERGOUS may, at any time after the third anniversary of the Effective Date, terminate this Agreement with or without cause upon not less than one hundred and eighty (180) days prior written notice to DIALOG."
+          ],
+          "answer": "Yes"
+        },
+        "Cap On Liability": {
+          "spans": [
+            "IN ADDITION, ENERGOUS' LIABILITY WITH RESPECT TO ITS OBLIGATIONS UNDER SECTION 12.1(b) SHALL IN NO EVENT EXCEED [***].",
+            "In the event any warranty claim is due to or arises from an Epidemic Defect, ENERGOUS will be responsible for all costs and expenses directly incurred by DIALOG or its Affiliates or their respective customers as a result of reasonable inspection, servicing, repairs, replacements, recall notices, recalls and responses with respect thereto, provided that ENERGOUS' aggregate liability to DIALOG and its Affiliates and their respective customers under this paragraph (d) will not exceed [***] per occurrence of an Epidemic Defect.",
+            "EXCEPT IN THE CASE OF (a) ANY BREACH OF SECTION 10 (CONFIDENTIALITY), (b) THE PARTIES' OBLIGATIONS UNDER SECTION 12 (INDEMNIFICATION), (c) A PARTY'S GROSS NEGLIGENCE OR WILLFUL MISCONDUCT, OR (d) LIABILITY ARISING FROM EPIDEMIC DEFECTS (WHICH WILL BE SUBJECT TO THE LIMITATION SET FORTH IN SECTION 11.2(d)), IN NO EVENT WILL EITHER PARTY BE LIABLE UNDER THIS AGREEMENT, REGARDLESS OF THE FORM OF ANY CLAIM OR ACTION (WHETHER IN CONTRACT, NEGLIGENCE, STRICT LIABILITY OR OTHERWISE), FOR ANY (i) INDIRECT, PUNITIVE, INCIDENTAL, RELIANCE, SPECIAL, EXEMPLARY OR CONSEQUENTIAL DAMAGES, INCLUDING, BUT NOT LIMITED TO, LOSS OF BUSINESS, REVENUES, PROFITS OR GOODWILL, OR (ii) AGGREGATE DAMAGES IN EXCESS OF [***]."
+          ],
+          "answer": "Yes"
+        }
+      }
+    },
+    {
+      "contract_id": "ETELOS,INC_03_09_2004-EX-10.8-DISTRIBUTOR AGREEMENT",
+      "filename": "ETELOS,INC_03_09_2004-EX-10.8-DISTRIBUTOR AGREEMENT.PDF",
+      "txt_path": "data/raw/full_contract_txt/ETELOS,INC_03_09_2004-EX-10.8-DISTRIBUTOR AGREEMENT.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_III/Distributor/ETELOS,INC_03_09_2004-EX-10.8-DISTRIBUTOR AGREEMENT.PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "DISTRIBUTOR AGREEMENT"
+          ],
+          "answer": "DISTRIBUTOR AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "Tripath",
+            "Uniquest Corporation",
+            "Distributor",
+            "Tripath Technology, Inc."
+          ],
+          "answer": "Tripath Technology, Inc. (\"Tripath\"); Uniquest Corporation (\"Distributor\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "7/7/98"
+          ],
+          "answer": "7/7/98"
+        },
+        "Effective Date": {
+          "spans": [
+            "7/1/98"
+          ],
+          "answer": "7/1/98"
+        },
+        "Expiration Date": {
+          "spans": [
+            "The terms of this Agreement shall be one year from the effective date and will be automatically renewed on each anniversary of the effective date, for a renewal term of one year unless either party provides written notification of its intention not to renew this Agreement at least one month prior to the expiration of the initial or any renewal terms.",
+            "Distributor's appointment is for a term of one year from the Effective Date, renewable automatically unless terminated under Section 18"
+          ],
+          "answer": "perpetual"
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement will be governed by the laws of California, without reference to conflicts of laws."
+          ],
+          "answer": "California"
+        },
+        "Renewal Term": {
+          "spans": [
+            "The terms of this Agreement shall be one year from the effective date and will be automatically renewed on each anniversary of the effective date, for a renewal term of one year unless either party provides written notification of its intention not to renew this Agreement at least one month prior to the expiration of the initial or any renewal terms."
+          ],
+          "answer": "successive 1 year"
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [
+            "The terms of this Agreement shall be one year from the effective date and will be automatically renewed on each anniversary of the effective date, for a renewal term of one year unless either party provides written notification of its intention not to renew this Agreement at least one month prior to the expiration of the initial or any renewal terms."
+          ],
+          "answer": "1 month"
+        },
+        "Termination For Convenience": {
+          "spans": [
+            "Tripath or Distributor may terminate this Agreement for any reason with thirty days written notice."
+          ],
+          "answer": "Yes"
+        },
+        "Cap On Liability": {
+          "spans": [
+            "The foregoing provisions of this section 19 state the entire liability and obligations of Tripath and the exclusive remedy of Distributor and its customers, with respect to any actual or alleged intellectual property infringement by the Products.",
+            "Neither Tripath nor Distributor will be liable for any incidental or consequential<omitted>damages (including, without limitation, damages for loss of business profits, business interruption, loss of business information, or other pecuniary loss) arising out of this Agreement, even if advised of the possibility of such damages."
+          ],
+          "answer": "Yes"
+        }
+      }
+    },
+    {
+      "contract_id": "EuromediaHoldingsCorp_20070215_10SB12G_EX-10.B(01)_525118_EX-10.B(01)_Content License Agreement",
+      "filename": "EuromediaHoldingsCorp_20070215_10SB12G_EX-10.B(01)_525118_EX-10.B(01)_Content License Agreement.pdf",
+      "txt_path": "data/raw/full_contract_txt/EuromediaHoldingsCorp_20070215_10SB12G_EX-10.B(01)_525118_EX-10.B(01)_Content License Agreement.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_I/License_Agreements/EuromediaHoldingsCorp_20070215_10SB12G_EX-10.B(01)_525118_EX-10.B(01)_Content License Agreement.pdf",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "VIDEO-ON-DEMAND CONTENT LICENSE AGREEMENT"
+          ],
+          "answer": "VIDEO-ON-DEMAND CONTENT LICENSE AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "EuroMedia Holdings Corp.",
+            "Rogers",
+            "Rogers Cable Communications Inc.",
+            "Licensor"
+          ],
+          "answer": "Rogers Cable Communications Inc. (\"Rogers\"); EuroMedia Holdings Corp. (\"Licensor\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "July 11 , 2006"
+          ],
+          "answer": "7/11/06"
+        },
+        "Effective Date": {
+          "spans": [
+            "July 11 , 2006"
+          ],
+          "answer": "7/11/06"
+        },
+        "Expiration Date": {
+          "spans": [
+            "The term of this Agreement (the \"Initial Term\") shall commence as of the Effective Date and, unless earlier terminated in accordance with this Agreement, shall terminate on June 30, 2010."
+          ],
+          "answer": "6/30/10"
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement is subject to all laws, regulations, license conditions and decisions of the Canadian Radio-television and Telecommunications Commission (\"CRTC\") municipal, provincial and federal governments or other authorities which are applicable to Rogers and/or Licensor, and which are now in force or hereafter adopted (\"Applicable Law\").",
+            "This Agreement shall be governed by laws of the Province of Ontario and the federal laws of Canada applicable therein."
+          ],
+          "answer": "Ontario, Canada"
+        },
+        "Renewal Term": {
+          "spans": [
+            "At Rogers' option, this Agreement shall renew for a subsequent term of two (2) years on the terms and conditions herein (the \"Renewal Term\")."
+          ],
+          "answer": "2 years"
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [
+            "Notwithstanding the foregoing, if, at the expiry of this Agreement following the Initial Term or the Renewal Term (if any), as applicable, Licensor and Rogers have not executed a new agreement governing the VOD distribution and exhibition of Licensed Programs and Rogers (or its permitted assigns) continues to distribute and exhibit Licensed Programs on the ROD Service following such expiry, such continued distribution and exhibition shall be governed by the terms of this Agreement in effect at the time of expiry, except that each of Licensor and Rogers shall have the right, on sixty (60) days' prior written notice, to terminate this Agreement, as so extended."
+          ],
+          "answer": "60 days"
+        },
+        "Termination For Convenience": {
+          "spans": [
+            "Notwithstanding any other provision of this Agreement, Rogers may terminate this Agreement, at any time, upon sixty (60) days' prior written notice to Licensor."
+          ],
+          "answer": "Yes"
+        },
+        "Cap On Liability": {
+          "spans": [
+            "Except with respect to any claim or liability arising from an infringement of any third party intellectual property right, in no event shall either party be liable for any special, indirect, consequential, punitive or incidental damages of any kind"
+          ],
+          "answer": "Yes"
+        }
+      }
+    },
+    {
+      "contract_id": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_POWEROF",
+      "filename": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_POWEROF.pdf",
+      "txt_path": "data/raw/full_contract_txt/FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_POWEROF.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_II/Service/FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_POWEROF.pdf",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "LIMITED POWER OF ATTORNEY"
+          ],
+          "answer": "LIMITED POWER OF ATTORNEY"
+        },
+        "Parties": {
+          "spans": [
+            "Adviser",
+            "FASC",
+            "FEDERATED ADVISORY SERVICES COMPANY",
+            "FEDERATED INVESTMENT MANAGEMENT COMPANY"
+          ],
+          "answer": "FEDERATED INVESTMENT MANAGEMENT COMPANY (\"Adviser\"); FEDERATED ADVISORY SERVICES COMPANY (\"FASC\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "January 1, 2004"
+          ],
+          "answer": "1/1/04"
+        },
+        "Effective Date": {
+          "spans": [],
+          "answer": ""
+        },
+        "Expiration Date": {
+          "spans": [
+            "This Limited Power of Attorney shall be revoked and terminated automatically upon the cancellation or termination of the Services Agreement or as to any Fund upon the cancellation or termination of the Adviser's Investment Advisory Contract for such Fund."
+          ],
+          "answer": ""
+        },
+        "Governing Law": {
+          "spans": [
+            "This Limited Power of Attorney shall be governed and construed in accordance with the laws of the Commonwealth of Pennsylvania without reference to principles of conflicts of laws."
+          ],
+          "answer": "Pennsylvania"
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [],
+          "answer": "No"
+        }
+      }
+    },
+    {
+      "contract_id": "GIGGLESN_HUGS,INC_06_23_2016-EX-10.2-STRATEGIC ALLIANCE AGREEMENT",
+      "filename": "GIGGLESN_HUGS,INC_06_23_2016-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.PDF",
+      "txt_path": "data/raw/full_contract_txt/GIGGLESN_HUGS,INC_06_23_2016-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_III/Strategic Alliance/GIGGLESN_HUGS,INC_06_23_2016-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "Strategic Alliance Agreement"
+          ],
+          "answer": "Strategic Alliance Agreement"
+        },
+        "Parties": {
+          "spans": [
+            "Giggles N' Hugs, Inc.",
+            "Consultant",
+            "Company\"",
+            "Kiddo, Inc."
+          ],
+          "answer": "Giggles N' Hugs, Inc. (\"Company\"); Kiddo, Inc. (\"Consultant\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "May 17, 2016"
+          ],
+          "answer": "5/17/16"
+        },
+        "Effective Date": {
+          "spans": [
+            "May 17, 2016"
+          ],
+          "answer": "5/17/16"
+        },
+        "Expiration Date": {
+          "spans": [
+            "Either party may terminate this agreement after 3 years following the effective date."
+          ],
+          "answer": "5/17/19"
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement will be governed by and construed in accordance with the laws of the State of California excluding that body of law pertaining to conflict of laws, except with respect to issues governed by the copyright laws of the United States."
+          ],
+          "answer": "California"
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [],
+          "answer": "No"
+        }
+      }
+    },
+    {
+      "contract_id": "GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEMENT",
+      "filename": "GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEMENT.PDF",
+      "txt_path": "data/raw/full_contract_txt/GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEMENT.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_II/Consulting Agreements/GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEMENT.PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "CONSULTING AGREEMENT"
+          ],
+          "answer": "CONSULTING AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "Global Technologies, Ltd",
+            "Timothy Cabrera",
+            "(individually, a \"Party\"; collectively, the \"Parties\").",
+            "Consultant",
+            "Company"
+          ],
+          "answer": "Global Technologies, Ltd (\"Company\"); Timothy Cabrera (\"Consultant\"); Company and Consultant (individually, a \u201cParty\u201d; collectively, the \u201cParties\u201d)"
+        },
+        "Agreement Date": {
+          "spans": [
+            "This Consulting Agreement (the \"Agreement\") is made and entered into as of this 2nd day of January 2020,"
+          ],
+          "answer": "1/2/20"
+        },
+        "Effective Date": {
+          "spans": [
+            "2nd day of January 2020"
+          ],
+          "answer": "1/2/20"
+        },
+        "Expiration Date": {
+          "spans": [
+            "This Agreement shall be in full force and effect commencing on January 2, 2020 and shall remain in effect for one (1) year or until Consultant completes the services requested"
+          ],
+          "answer": "1/2/21"
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement and the legal relations among the Parties hereto shall be governed by and construed in accordance with the laws of the State of Florida, without regard to its conflict of law doctrine."
+          ],
+          "answer": "Florida"
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [],
+          "answer": "No"
+        }
+      }
+    },
+    {
+      "contract_id": "GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement2",
+      "filename": "GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement2.pdf",
+      "txt_path": "data/raw/full_contract_txt/GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement2.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_I/License_Agreements/GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement2.pdf",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "Wireless Content License Agreement Number 12965",
+            "AMENDMENT NO. 1"
+          ],
+          "answer": "AMENDMENT NO. 1\n\nWireless Content License Agreement Number 12965"
+        },
+        "Parties": {
+          "spans": [
+            "Glu Mobile, Inc. f/k/a Sorrent, Inc.",
+            "Licensee",
+            "Fox Mobile Entertainment, Inc.",
+            "Fox"
+          ],
+          "answer": "Fox Mobile Entertainment (\"Fox\"); Glu Mobile, Inc. f/k/a Sorrent, Inc. (\"Licensee\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "November 11, 2005"
+          ],
+          "answer": "11/18/05"
+        },
+        "Effective Date": {
+          "spans": [],
+          "answer": ""
+        },
+        "Expiration Date": {
+          "spans": [],
+          "answer": ""
+        },
+        "Governing Law": {
+          "spans": [],
+          "answer": ""
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [],
+          "answer": "No"
+        }
+      }
+    },
+    {
+      "contract_id": "GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement",
+      "filename": "GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement.pdf",
+      "txt_path": "data/raw/full_contract_txt/GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_I/Endorsement/GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement.pdf",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "ENDORSEMENT AGREEMENT"
+          ],
+          "answer": "ENDORSEMENT AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "NFLA-NC",
+            "National Football League Alumni, Inc.",
+            "Gridiron BioNutrients\u2122",
+            "NFLA",
+            "National Football League Alumni - Northern California Chapter",
+            "Food For Athletes, Inc",
+            "(collectively the \"Company\")."
+          ],
+          "answer": "National Football League Alumni - Northern America Chapter (\"NFLA-NC\"); National Football League Alumni, Inc (\"NFLA\"); Food For Athletes, Inc./Gridiron BioNutrients\u2122 (collectively the \"Company\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "October 30, 2017"
+          ],
+          "answer": "10/30/17"
+        },
+        "Effective Date": {
+          "spans": [
+            "All terms of this Agreement will automatically commence on November 1st, 2017, and expire on November 2nd, 2020."
+          ],
+          "answer": "11/1/17"
+        },
+        "Expiration Date": {
+          "spans": [
+            "All terms of this Agreement will automatically commence on November 1st, 2017, and expire on November 2nd, 2020."
+          ],
+          "answer": "11/2/20"
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement shall be governed by, and its provisions enforced in accordance with, the laws of California without regard to its principles of conflicts of laws."
+          ],
+          "answer": "California"
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [
+            "Notwithstanding anything to the contrary in this Agreement, if Company incurs any expenses, damages or other liabilities (including but not limited to reasonable attorney's fees) in connection with the performance or nonperformance of any term or provision of this Agreement, NFLA's liability to Company shall not exceed the remuneration, excluding reimbursement of expenses, actually paid to NFLA by Company",
+            "In no event will NFLA be liable for any indirect, incidental, reliance, special or consequential damages arising out of the performance or nonperformance of this Agreement, whether or not NFLA had been advised of the possibility of such damages."
+          ],
+          "answer": "Yes"
+        }
+      }
+    },
+    {
+      "contract_id": "HALITRON,INC_03_01_2005-EX-10.15-SPONSORSHIP AND DEVELOPMENT AGREEMENT",
+      "filename": "HALITRON,INC_03_01_2005-EX-10.15-SPONSORSHIP AND DEVELOPMENT AGREEMENT.PDF",
+      "txt_path": "data/raw/full_contract_txt/HALITRON,INC_03_01_2005-EX-10.15-SPONSORSHIP AND DEVELOPMENT AGREEMENT.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_II/Sponsorship/HALITRON,INC_03_01_2005-EX-10.15-SPONSORSHIP AND DEVELOPMENT AGREEMENT.PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "SPONSORSHIP AND DEVELOPMENT AGREEMENT"
+          ],
+          "answer": "SPONSORSHIP AND DEVELOPMENT AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "TDA",
+            "RICK SMITH ENTERPRISES",
+            "Smith",
+            "TEKNIK DIGITAL ARTS INC."
+          ],
+          "answer": "TEKNIK DIGITAL ARTS INC. (\"TDA\"); RICK SMITH ENTERPRISES (\"Smith\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "August 6, 2004"
+          ],
+          "answer": "8/6/04"
+        },
+        "Effective Date": {
+          "spans": [
+            "August 6, 2004"
+          ],
+          "answer": "8/6/04"
+        },
+        "Expiration Date": {
+          "spans": [
+            "The term of this Agreement (the \"Term\") shall commence on the Effective Date and terminate at the end of the Exclusivity Period (i.e., a three (3) year period commencing on the Effective Date)."
+          ],
+          "answer": "8/6/07"
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement shall be governed by the laws of the State of Arizona applicable to agreements fully executed and performed therein.",
+            "This Agreement will be deemed entered into in Arizona and will be governed by and interpreted in accordance with the internal substantive laws of the State of Arizona without reference to conflicts of law provisions."
+          ],
+          "answer": "Arizona"
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [
+            "In no event (including, but not limited to, Smith's default hereunder) shall Smith be liable to TDA (or any entity claiming through TDA) for any amount in excess of the amounts actually received by Smith hereunder, excluding the reimbursement of expenses.",
+            "Under no circumstances will Smith be liable to TDA or any other entity for any special, consequential, indirect, exemplary and/or punitive damages, or for loss of good will or business profits."
+          ],
+          "answer": "Yes"
+        }
+      }
+    },
+    {
+      "contract_id": "HerImports_20161018_8-KA_EX-10.14_9765707_EX-10.14_Maintenance Agreement",
+      "filename": "HerImports_20161018_8-KA_EX-10.14_9765707_EX-10.14_Maintenance Agreement.pdf",
+      "txt_path": "data/raw/full_contract_txt/HerImports_20161018_8-KA_EX-10.14_9765707_EX-10.14_Maintenance Agreement.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_I/Maintenance/HerImports_20161018_8-KA_EX-10.14_9765707_EX-10.14_Maintenance Agreement.pdf",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "SOFTWARE MAINTENANCE AGREEMENT"
+          ],
+          "answer": "SOFTWARE MAINTENANCE AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "LEADER",
+            "EZJR",
+            "Leader Act Ltd",
+            "EZJR, Inc."
+          ],
+          "answer": "Leader Act Ltd (\u201cLEADER\u201d); EZJR, Inc. (\u201cEZJR\u201d);"
+        },
+        "Agreement Date": {
+          "spans": [
+            "October 13, 2016"
+          ],
+          "answer": "10/13/16"
+        },
+        "Effective Date": {
+          "spans": [],
+          "answer": ""
+        },
+        "Expiration Date": {
+          "spans": [
+            "Subject to all other terms and conditions set forth herein, as of the date of this agreement, LEADER maintain the software for an additional five years."
+          ],
+          "answer": "10/13/21"
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement and any matters arising out of or related to this Agreement will be governed by the laws of the State of Nevada."
+          ],
+          "answer": "Nevada"
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [],
+          "answer": "No"
+        }
+      }
+    },
+    {
+      "contract_id": "INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT",
+      "filename": "INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT.PDF",
+      "txt_path": "data/raw/full_contract_txt/INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_III/Supply/INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT.PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "SUPPLY AGREEMENT"
+          ],
+          "answer": "SUPPLY AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "HOVIONE INTER AG",
+            "INTERSECT ENT, Inc.",
+            "OVIONE and INTERSECT are each sometimes referred to herein as a \"Party\" and together as the \"Parties.\"",
+            "HOVIONE",
+            "INTERSECT"
+          ],
+          "answer": "HOVIONE INTER AG (\"HOVIONE\"); INTERSECT ENT, Inc. (\"INTERSECT\"); (each as \"Party\", together as \"Parties\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "20t h day of January, 2020"
+          ],
+          "answer": "1/20/20"
+        },
+        "Effective Date": {
+          "spans": [
+            "20t h day of January, 2020"
+          ],
+          "answer": "1/20/20"
+        },
+        "Expiration Date": {
+          "spans": [
+            "Unless terminated in accordance with the provisions of Section 10.2 below, the term of this Agreement shall commence on the Effective Date and shall continue in effect for a FIVE (5) year period."
+          ],
+          "answer": "1/20/25"
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement is to be governed by and construed in accordance with the laws of the State of New York, United States, notwithstanding any conflict of law provisions to the contrary."
+          ],
+          "answer": "New York"
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [
+            "NOTWITHSTANDING ANYTHING IN THIS AGREEMENT TO THE CONTRARY, IN NO EVENT WILL EITHER PARTY BE LIABLE FOR ANY SPECIAL, INCIDENTAL, CONSEQUENTIAL OR INDIRECT DAMAGES ARISING OUT OF THIS AGREEMENT, HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY.",
+            "FURTHER AND NOTWITHSTANDING ANYTHING TO THE CONTRARY IN THIS AGREEMENT, THE TOTAL LIABILITY PER YEAR OF HOVIONE SHALL BE LIMITED TO THE VALUE OF THE REVENUES COLLECTED IN THE PREVIOUS CONTRACTUAL YEAR."
+          ],
+          "answer": "Yes"
+        }
+      }
+    },
+    {
+      "contract_id": "IPAYMENT,INC_05_14_2007-EX-10.1-SPONSORSHIP AGREEMENT",
+      "filename": "IPAYMENT,INC_05_14_2007-EX-10.1-SPONSORSHIP AGREEMENT.PDF",
+      "txt_path": "data/raw/full_contract_txt/IPAYMENT,INC_05_14_2007-EX-10.1-SPONSORSHIP AGREEMENT.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_III/Sponsorship/IPAYMENT,INC_05_14_2007-EX-10.1-SPONSORSHIP AGREEMENT.PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "SPONSORSHIP AGREEMENT"
+          ],
+          "answer": "SPONSORSHIP AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "Wells Fargo Bank, N.A",
+            "Bank",
+            "iPayment, Inc.",
+            "FDMS",
+            "First Data Merchant Services Corporation",
+            "ISO"
+          ],
+          "answer": "iPayment, Inc. (\"ISO\"); First Data Merchant Services Corporation (\"FDMS\"); Wells Fargo Bank, N.A. (\"Bank\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "January 29, 2007"
+          ],
+          "answer": "1/29/07"
+        },
+        "Effective Date": {
+          "spans": [
+            "January 29, 2007"
+          ],
+          "answer": "1/29/07"
+        },
+        "Expiration Date": {
+          "spans": [
+            "The initial term of this Agreement shall be four (4) Processing Years commencing on the Effective Date of this Agreement and ending on June 30, 2010 unless"
+          ],
+          "answer": "6/30/10"
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement shall be governed by and construed in accordance with the laws of the State of New York, without giving effect to New York conflict laws."
+          ],
+          "answer": "New York"
+        },
+        "Renewal Term": {
+          "spans": [
+            "Thereafter, this Agreement shall automatically continue in effect until either party gives the other at least six (6) months prior written notice of termination."
+          ],
+          "answer": "perpetual"
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [
+            "Thereafter, this Agreement shall automatically continue in effect until either party gives the other at least six (6) months prior written notice of termination."
+          ],
+          "answer": "(6) months"
+        },
+        "Termination For Convenience": {
+          "spans": [
+            "ISO may terminate this Agreement prior to its expiration for cause upon prior written notice to SERVICERS as follows:<omitted>(j)   At any time upon one hundred eighty (180) days prior written notice to the SERVICERS with no penalty.",
+            "SERVICERS may terminate this Agreement prior to its expiration for cause upon prior written notice to ISO as follows:<omitted>(k)   Upon the termination of the Service Agreement for any reason with one hundred eighty (180) days prior written notice to ISO;"
+          ],
+          "answer": "Yes"
+        },
+        "Cap On Liability": {
+          "spans": [
+            "Notwithstanding anything in this Agreement to the contrary, in no event shall any party hereto, their respective Affiliates or any of their respective directors, officers, employees, agents or subcontractors, be liable under any theory of tort, contract, strict liability or other legal theory for lost profits, lost revenues, lost business opportunities, exemplary, punitive, special, incidental, indirect or consequential damages, each of which is hereby excluded by agreement of the parties, regardless of whether the damages were foreseeable or whether any party or any entity has been advised of the possibility of the damages.",
+            "Notwithstanding anything in this Agreement to the contrary, the cumulative liability of each of SERVICERS and ISO for all Losses, claims, suits, controversies, breaches or damages arising out of or related to this Agreement<omitted>regardless of the form of action or legal theory relating to events in any one Processing Year shall not exceed [***] [***] times the amount of clearing/sponsorship fees paid to SERVICERS by ISO pursuant to this Agreement during the immediately preceding [***] [***] full months; provided, however, that this limitation shall not apply to either party's obligation to indemnify the other for credit/fraud losses or Losses arising from or related to the indemnifying party's (or its agents, representatives, Merchants, Other MSP's or IC's) failure to comply with Rules."
+          ],
+          "answer": "Yes"
+        }
+      }
+    },
+    {
+      "contract_id": "IdeanomicsInc_20151124_8-K_EX-10.2_9354744_EX-10.2_Content License Agreement",
+      "filename": "IdeanomicsInc_20151124_8-K_EX-10.2_9354744_EX-10.2_Content License Agreement.pdf",
+      "txt_path": "data/raw/full_contract_txt/IdeanomicsInc_20151124_8-K_EX-10.2_9354744_EX-10.2_Content License Agreement.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_I/License_Agreements/IdeanomicsInc_20151124_8-K_EX-10.2_9354744_EX-10.2_Content License Agreement.pdf",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "FORM OF CONTENT LICENSE AGREEMENT"
+          ],
+          "answer": "FORM OF CONTENT LICENSE AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "YOU ON DEMAND HOLDINGS, INC.",
+            "Licensor",
+            "Licensee",
+            "Beijing Sun Seven Stars Culture Development Limited"
+          ],
+          "answer": "Beijing Sun Seven Stars Culture Development Limited (\"Licensor\"); YOU ON DEMAND HOLDINGS, INC (\"Licensee\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "___________, 2015"
+          ],
+          "answer": "[]/[]/2015"
+        },
+        "Effective Date": {
+          "spans": [
+            "__________, 2015"
+          ],
+          "answer": "[]/[]/2015"
+        },
+        "Expiration Date": {
+          "spans": [
+            "The Term of this Agreement (the \"Term\") shall commence on the Effective Date listed above and continue for twenty (20) years, unless sooner terminated as provided in Section 7(b)."
+          ],
+          "answer": "[]/[]/2035"
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement shall be governed by and construed in all respects in accordance with the laws of the State of New York, without giving effect to any conflicts of laws principles.",
+            "The merits of the dispute shall be resolved in accordance with the laws of the State of New York, without reference to its choice of law rules."
+          ],
+          "answer": "New York"
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [
+            "EXCEPT FOR THE ABOVE INDEMNIFICATION OBLIGATIONS AND FOR BREACHES OF SECTION 14, NEITHER PARTY SHALL BE LIABLE TO THE OTHER FOR ANY INCIDENTAL, CONSEQUENTIAL, SPECIAL OR PUNITIVE DAMAGES ARISING OUT OF THIS AGREEMENT (INCLUDING, BUT NOT LIMITED TO, LOSS OF PROFITS), WHETHER IN AN ACTION OR ARISING OUT OF BREACH OF CONTRACT, TORT OR ANY OTHER CAUSE OF ACTION EVEN IF SUCH PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES."
+          ],
+          "answer": "Yes"
+        }
+      }
+    },
+    {
+      "contract_id": "LiquidmetalTechnologiesInc_20200205_8-K_EX-10.1_11968198_EX-10.1_Development Agreement",
+      "filename": "LiquidmetalTechnologiesInc_20200205_8-K_EX-10.1_11968198_EX-10.1_Development Agreement.pdf",
+      "txt_path": "data/raw/full_contract_txt/LiquidmetalTechnologiesInc_20200205_8-K_EX-10.1_11968198_EX-10.1_Development Agreement.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_I/Development/LiquidmetalTechnologiesInc_20200205_8-K_EX-10.1_11968198_EX-10.1_Development Agreement.pdf",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "BUSINESS DEVELOPMENT AGREEMENT"
+          ],
+          "answer": "BUSINESS DEVELOPMENT AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "LIQUIDMETAL TECHNOLOGIES, INC.",
+            "Eutectix",
+            "EUTECTIX, LLC",
+            "Liquidmetal"
+          ],
+          "answer": "LIQUIDMETAL TECHNOLOGIES, INC. (\"Liquidmetal\"); EUTECTIX, LLC (\"Eutectix\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            ", 2020"
+          ],
+          "answer": "[]/[]/2020"
+        },
+        "Effective Date": {
+          "spans": [
+            ", 2020"
+          ],
+          "answer": "[]/[]/2020"
+        },
+        "Expiration Date": {
+          "spans": [
+            "The initial term of this Agreement shall commence on the Effective Date and shall continue until the fifth (5t h) anniversary of the Effective Date (the \"Term\"), unless the Agreement is sooner terminated in accordance with the terms of this Agreement."
+          ],
+          "answer": "[]/[]/2025"
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement, the legal relations between the parties, and any action, whether contractual or non-contractual, instituted by any party with respect to matters arising under or growing out of or in connection with or in respect of this Agreement shall be governed by and construed in accordance with the internal laws of the State of Arizona (U.S.A.), excluding any choice of law rules that may direct the application of the laws of another jurisdiction, and except that questions affecting the construction and effect of any Patent shall be determined by the law of the country in which the Patent has been granted."
+          ],
+          "answer": "Arizona"
+        },
+        "Renewal Term": {
+          "spans": [
+            "Upon the expiration of the Term, the Term shall automatically extend for successive 12-month periods until one Party terminates the Agreement by providing at least 180 days prior written notice to the other Party prior to the expiration of the then-current term or unless sooner terminated in accordance with the terms of this Agreement."
+          ],
+          "answer": "succesive 1 year"
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [
+            "Either Party may terminate this Agreement for any reason upon providing 180 days prior written notice to the other Party prior to the expiration of the then-current term or unless sooner terminated in accordance with the terms of this Agreement.",
+            "Upon the expiration of the Term, the Term shall automatically extend for successive 12-month periods until one Party terminates the Agreement by providing at least 180 days prior written notice to the other Party prior to the expiration of the then-current term or unless sooner terminated in accordance with the terms of this Agreement."
+          ],
+          "answer": "180 days"
+        },
+        "Termination For Convenience": {
+          "spans": [
+            "Either Party may terminate this Agreement for any reason upon providing 180 days prior written notice to the other Party prior to the expiration of the then-current term or unless sooner terminated in accordance with the terms of this Agreement."
+          ],
+          "answer": "Yes"
+        },
+        "Cap On Liability": {
+          "spans": [
+            "NEITHER PARTY SHALL BE LIABLE TO OTHER PARTY FOR ANY LOST PROFITS, LOST REVENUES, OR ANY OTHER INCIDENTAL, INDIRECT, PUNITIVE, SPECIAL OR CONSEQUENTIAL DAMAGES WHATSOEVER ARISING OUT OF THIS AGREEMENT OR ANY ORDER, OR OUT OF THE PERFORMANCE OR BREACH OF THIS AGREEMENT OR ANY ORDER, EVEN IF THE PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES."
+          ],
+          "answer": "Yes"
+        }
+      }
+    },
+    {
+      "contract_id": "Loop Industries, Inc. - Marketing Agreement",
+      "filename": "Loop Industries, Inc. - Marketing Agreement.PDF",
+      "txt_path": "data/raw/full_contract_txt/Loop Industries, Inc. - Marketing Agreement.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_III/Marketing/Loop Industries, Inc. - Marketing Agreement.PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "Marketing Agreement"
+          ],
+          "answer": "Marketing Agreement"
+        },
+        "Parties": {
+          "spans": [
+            "each of Loop and Joint Venture Company is a \"Party\"; together they are the \"Parties\"",
+            "Loop",
+            "Indorama Loop Technologies, LLC",
+            "Joint Venture Company",
+            "Loop Industries, Inc."
+          ],
+          "answer": "Loop Industries, Inc. (\"Loop\"); Indorama Loop Technologies, LLC (\"Joint Venture Company\u201d); Loop and Joint Venture Company (individually a \"Party, together they are the \"Parties\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "September __, 2018"
+          ],
+          "answer": "09/[]/2018"
+        },
+        "Effective Date": {
+          "spans": [
+            "September __, 2018"
+          ],
+          "answer": "09/[]/2018"
+        },
+        "Expiration Date": {
+          "spans": [
+            "This Agreement begins on the Effective Date and shall continue indefinitely unless sooner terminated as provided in this Article 5."
+          ],
+          "answer": "perpetual"
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement shall be governed by and interpreted in accordance with the laws of the State of Delaware, United States of America, without reference to conflict-of-laws principles."
+          ],
+          "answer": "Delaware"
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [
+            "JOINT VENTURE COMPANY'S TOTAL CUMULATIVE LIABILITY TO THE LOOP PARTIES WITH RESPECT TO A TRANSFERRED CONTRACT, IN ALL CIRCUMSTANCES AND REGARDLESS OF THE THEORY OF RECOVERY, SHALL BE LIMITED TO THE AMOUNT OF ACTUAL, DIRECT, AND DOCUMENTED DAMAGES THE APPLICABLE AUTHORIZED CUSTOMER ACTUALLY RECOVERS FROM THE LOOP PARTIES UNDER THE TRANSFERRED CONTRACT BASED SOLELY ON JOINT VENTURE COMPANY'S BREACH OF SUCH TRANSFERRED CONTRACT.",
+            "IN NO EVENT WILL EITHER PARTY BE LIABLE TO THE OTHER UNDER THIS AGREEMENT OR OTHERWISE FOR CONSEQUENTIAL, SPECIAL, INCIDENTAL, EXEMPLARY, STATUTORY, OR PUNITIVE DAMAGES ARISING OUT OF OR RELATED TO THIS AGREEMENT."
+          ],
+          "answer": "Yes"
+        }
+      }
+    },
+    {
+      "contract_id": "MACROGENICSINC_08_02_2013-EX-10-COLLABORATION AGREEMENT",
+      "filename": "MACROGENICSINC_08_02_2013-EX-10-COLLABORATION AGREEMENT.PDF",
+      "txt_path": "data/raw/full_contract_txt/MACROGENICSINC_08_02_2013-EX-10-COLLABORATION AGREEMENT.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_II/Collaboration/MACROGENICSINC_08_02_2013-EX-10-COLLABORATION AGREEMENT.PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "Collaboration Agreement"
+          ],
+          "answer": "Collaboration Agreement"
+        },
+        "Parties": {
+          "spans": [
+            "MacroGenics and Green Cross may be referred to herein individually as a \"Party\" or collectively as the \"Parties.",
+            "MacroGenics, Inc.",
+            "Green Cross Corp.",
+            "Green Cross",
+            "MacroGenics"
+          ],
+          "answer": "MacroGenics, Inc. (\"MacroGenics\"); Green Cross Corp. (\"Green Cross\"); MacroGenics and Green Cross (individually as a \u201cParty\u201d or collectively as the \u201cParties\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "June , 2010"
+          ],
+          "answer": "06/[]/2010"
+        },
+        "Effective Date": {
+          "spans": [
+            "June , 2010"
+          ],
+          "answer": "06/[]/2010"
+        },
+        "Expiration Date": {
+          "spans": [
+            "\"Royalty Term\" means, with respect to sales of a Product in the Territory, the time period beginning on the First Commercial Sale of such Product in the Territory and expiring on the latest of the following dates:\n\n(a) ***\n\n(b) ***\n\n(c) ***<omitted>Unless earlier terminated, this Agreement shall continue in effect until the expiration of the Royalty Term as defined in Section 1.87 (\"Term\"), and thereafter Green Cross has no remaining payment obligations with respect to the Products pursuant to Section 8.5 above and MacroGenics shall have no further obligations hereunder."
+          ],
+          "answer": ""
+        },
+        "Governing Law": {
+          "spans": [
+            "Except as otherwise indicated, in all other respects, the right and obligations of the Parties under this Agreement shall be governed by and construed in accordance with the laws of the ***."
+          ],
+          "answer": ""
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [
+            "NEITHER PARTY SHALL BE LIABLE TO THE OTHER FOR ANY SPECIAL, CONSEQUENTIAL, INCIDENTAL, PUNITIVE, OR INDIRECT DAMAGES OR FOR LOST PROFITS ARISING FROM OR RELATING TO ANY BREACH OF THIS AGREEMENT, REGARDLESS OF ANY NOTICE OF THE POSSIBILITY OF SUCH DAMAGES."
+          ],
+          "answer": "Yes"
+        }
+      }
+    },
+    {
+      "contract_id": "MRSFIELDSORIGINALCOOKIESINC_01_29_1998-EX-10-FRANCHISE AGREEMENT",
+      "filename": "MRSFIELDSORIGINALCOOKIESINC_01_29_1998-EX-10-FRANCHISE AGREEMENT.PDF",
+      "txt_path": "data/raw/full_contract_txt/MRSFIELDSORIGINALCOOKIESINC_01_29_1998-EX-10-FRANCHISE AGREEMENT.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_II/Franchise/MRSFIELDSORIGINALCOOKIESINC_01_29_1998-EX-10-FRANCHISE AGREEMENT.PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "FRANCHISE AGREEMENT"
+          ],
+          "answer": "FRANCHISE AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "Pretzel Time",
+            "Pretzel Time, Inc.",
+            "doing business  as  Pretzel  Time",
+            "FRANCHISOR",
+            "Franchisee"
+          ],
+          "answer": "Pretzel Time, Inc. doing business as Pretzel Time (\"Pretzel Time\"; \"FRANCHISOR\"); Franchisee (\"Franchisee\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "this day of , 19"
+          ],
+          "answer": "[]/[]/19[]"
+        },
+        "Effective Date": {
+          "spans": [
+            "this day of , 19"
+          ],
+          "answer": "[]/[]/19[]"
+        },
+        "Expiration Date": {
+          "spans": [
+            "The term of this Agreement shall commence on the Effective Date of this Agreement  and shall expire  twenty (20) years from the  effective  date of this Agreement."
+          ],
+          "answer": ""
+        },
+        "Governing Law": {
+          "spans": [
+            "Except to the extent governed by the U.S. Trademark Act of 1946 (Lanham Act, 15 U.S.C.  \"1051 et seq.),  this Agreement,  the other agreements  referred herein,  and the offer and the sale of the  franchise  shall be  governed in all respects  and  aspects  by the  laws of the  Commonwealth  of  Pennsylvania  and expressly  excluding  the laws  pertaining  to the choice of law and conflict of laws."
+          ],
+          "answer": "Pennsylvania"
+        },
+        "Renewal Term": {
+          "spans": [
+            "Upon the expiration of the initial term of this  Agreement,  Franchisee shall  have the one time  right to obtain a  successor  franchise  to  operate a Pretzel  Time Unit at the Site (a  \"Successor  Franchise\")  for a single term of five (5) years  immediately  following the expiration of the initial term of the Franchise upon giving Pretzel Time six (6) months notice prior to the expiration of the then current term"
+          ],
+          "answer": "5 years"
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [
+            "Pretzel Time shall notify Franchisee  of the  nonrenewal  not  less  than  six  (6)  months  prior  to the expiration  of the term of this  Agreement."
+          ],
+          "answer": "6 months"
+        },
+        "Termination For Convenience": {
+          "spans": [
+            "Pretzel  Time  reserves  the right to  suspend  contributions/fees  and operations of the  Advertising  Fund for one or more  periods,  and the right to terminate the  Advertising  Fund, upon thirty (30) days' prior written notice to Franchisee."
+          ],
+          "answer": "Yes"
+        },
+        "Cap On Liability": {
+          "spans": [
+            "Pretzel Time shall not be liable to Franchisee,  the contractor, or any other person,  and Franchisee  waives all claims for liability or damages of any type  whatsoever  (whether  direct,  indirect,  incidental,   consequential,  or exemplary),  on account of the  rendition  of any  services  by Pretzel  Time in accordance  with  this  Section,  except  to the  extent  caused  by  the  gross negligence  or  intentional  misconduct  of  Pretzel  Time,  and  then  any such liability  or damages  shall be limited to five  thousand  dollars  ($5,000.00).",
+            "EXCEPT FOR CLAIMS  BROUGHT BY PRETZEL TIME WITH REGARD TO  FRANCHISEE'S OBLIGATIONS  TO MAKE PAYMENTS TO PRETZEL TIME  PURSUANT TO THIS  AGREEMENT OR TO INDEMNIFY  PRETZEL TIME PURSUANT TO THIS  AGREEMENT,  ANY AND ALL CLAIMS ARISING OUT OF OR RELATING TO THIS  AGREEMENT  OR THE  RELATIONSHIP  OF  FRANCHISEE  AND PRETZEL  TIME  PURSUANT TO THIS  AGREEMENT  SHALL BE BARRED  UNLESS AN ACTION IS COMMENCED  WITHIN:  (1) TWO (2)  YEARS  FROM THE DATE ON WHICH  THE ACT OR EVENT GIVING  RISE TO THE  CLAIM  OCCURRED  OR (2) ONE (1) YEAR FROM THE DATE ON WHICH FRANCHISEE  OR  PRETZEL  TIME KNEW OR SHOULD  HAVE  KNOWN,  IN THE  EXERCISE  OF REASONABLE  DILIGENCE OF THE FACTS GIVEN RISE TO SUCH CLAIMS,  WHICHEVER  OCCURS FIRST.",
+            "EXCEPT WITH RESPECT TO  FRANCHISEE'S  OBLIGATION  TO INDEMNIFY  PRETZEL TIME, THE PARTIES WAIVE TO THE FULLEST  EXTENT  PERMITTED BY LAW ANY RIGHT TO OR CLAIM FOR ANY PUNITIVE OR EXEMPLARY DAMAGES AGAINST THE OTHER AND AGREE THAT, IN THE EVENT OF A DISPUTE  BETWEEN THEM,  THE PARTY MAKING A CLAIM SHALL BE LIMITED TO RECOVERY OF ANY ACTUAL DAMAGES IT SUSTAINS."
+          ],
+          "answer": "Yes"
+        }
+      }
+    },
+    {
+      "contract_id": "MTITECHNOLOGYCORP_11_16_2004-EX-10.102-Reseller Agreement Premier Addendum",
+      "filename": "MTITECHNOLOGYCORP_11_16_2004-EX-10.102-Reseller Agreement Premier Addendum.PDF",
+      "txt_path": "data/raw/full_contract_txt/MTITECHNOLOGYCORP_11_16_2004-EX-10.102-Reseller Agreement Premier Addendum.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_II/Reseller/MTITECHNOLOGYCORP_11_16_2004-EX-10.102-Reseller Agreement Premier Addendum.PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "RESELLER AGREEMENT"
+          ],
+          "answer": "RESELLER AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "McDATA",
+            "McDATA CORPORATION",
+            "RESELLER",
+            "MTI TECHNOLOGY CORPORATION"
+          ],
+          "answer": "McDATA Corporation (\"McDATA\"); MTI Technology Corporation (\"Reseller\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "9/29/04"
+          ],
+          "answer": "9/29/04"
+        },
+        "Effective Date": {
+          "spans": [
+            "THE EFFECTIVE DATE OF THIS RESELLER AGREEMENT SHALL BE: Sept 29, 2004"
+          ],
+          "answer": "9/29/04"
+        },
+        "Expiration Date": {
+          "spans": [
+            "The initial term of this Agreement shall be for a period of one (1) year from the Effective Date unless sooner terminated pursuant to the termination provisions herein."
+          ],
+          "answer": "9/29/05"
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement shall be governed by and construed in accordance with the laws of the State of Colorado excluding its choice of law provisions."
+          ],
+          "answer": "Colorado"
+        },
+        "Renewal Term": {
+          "spans": [
+            "Thereafter, this Agreement automatically renews for successive terms of one (1) year."
+          ],
+          "answer": "successive 1 year"
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [
+            "Either party may terminate this Agreement without cause upon sixty (60) days prior written notice to the other party."
+          ],
+          "answer": "Yes"
+        },
+        "Cap On Liability": {
+          "spans": [
+            "Notwithstanding any provision herein to the contrary, McDATA's entire liability in any given instance from any cause whatsoever, and regardless of the form of action, whether in contract, warranty or tort (including negligence) or any other theory of liability in law or in equity, will in no event exceed the lease, of (i) the purchase price for the specific Product that is the subject matter of or is directly relative the cause of action; or (ii) Five Hundred Thousand Dollars ($500,000).",
+            "EXCEPT FOR A BREACH OF SECTION 8 (CONFIDENTIALITY), IN NO EVENT WILL EITHER PARTY BE LIABLE FOR ANY INDIRECT, PUNITIVE, SPECIAL, INCIDENTAL, EXEMPLARY OR CONSEQUENTIAL DAMAGES, NOR FOR ANY DAMAGES RELATING TO LOST DATA, LOST PROFITS, ADVERTISING OR PROMOTIONAL COSTS, TERMINATION OF EMPLOYEES, SALARIES OF EMPLOYEES OR SEVERANCE PAYMENTS, CREATION OF CUSTOMER BASE, OR FUTURE EXPECTATIONS OR OTHER ECONOMIC ADVANTAGE, HOWSOEVER ARISING AND REGARDLESS OF THE FORM OF ACTION, WHETHER IN CONTRACT, WARRANTY OR TORT (INCLUDING NEGLIGENCE) OR UNDER ANY OTHER THEORY OF LIABILITY IN LAW OR IN EQUITY, EVEN IF SUCH PARTY HAS BEEN PREVIOUSLY ADVISED OF THE POSSIBILITY OF SUCH DAMAGES."
+          ],
+          "answer": "Yes"
+        }
+      }
+    },
+    {
+      "contract_id": "ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT",
+      "filename": "ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT.PDF",
+      "txt_path": "data/raw/full_contract_txt/ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_III/Maintenance/ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT.PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "SUPPORT AND MAINTENANCE AGREEMENT"
+          ],
+          "answer": "SUPPORT AND MAINTENANCE AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "On2 Technologies, Inc.",
+            "Wildform",
+            "On2",
+            "Wildform, Inc."
+          ],
+          "answer": "On2 Technologies, Inc. (\"On2\"); Wildform, Inc. (\"Wildform\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "April __, 2005"
+          ],
+          "answer": "04/[]/2005"
+        },
+        "Effective Date": {
+          "spans": [
+            "April __, 2005"
+          ],
+          "answer": "04/[]/2005"
+        },
+        "Expiration Date": {
+          "spans": [
+            "Except as otherwise set forth in Sections 9.2 and 9.3 or Exhibit A hereof, the term of this Agreement shall be eighteen (18) months (\"Term\")."
+          ],
+          "answer": "10/[]/2006"
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement shall be governed by and construed in accordance with the laws of the State of New York, without giving effect to any choice of law or conflict of law provision or rule whether such provision or rule is that of the State of New York or any other jurisdiction."
+          ],
+          "answer": "New York"
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [],
+          "answer": "No"
+        }
+      }
+    },
+    {
+      "contract_id": "PACIFICSYSTEMSCONTROLTECHNOLOGYINC_08_24_2000-EX-10.53-SPONSORSHIP AGREEMENT",
+      "filename": "PACIFICSYSTEMSCONTROLTECHNOLOGYINC_08_24_2000-EX-10.53-SPONSORSHIP AGREEMENT.PDF",
+      "txt_path": "data/raw/full_contract_txt/PACIFICSYSTEMSCONTROLTECHNOLOGYINC_08_24_2000-EX-10.53-SPONSORSHIP AGREEMENT.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_III/Sponsorship/PACIFICSYSTEMSCONTROLTECHNOLOGYINC_08_24_2000-EX-10.53-SPONSORSHIP AGREEMENT.PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "SPONSORSHIP AGREEMENT"
+          ],
+          "answer": "SPONSORSHIP AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "(\"SLD\")",
+            "American Champion Media, Inc.",
+            "the \"Event\"",
+            "ACM",
+            "Shun Li De Commerce & Trading Ltd"
+          ],
+          "answer": "American Champion Media, (\"ACM\"); Shun Li De Commerce & Trading Ltd, (\"SLD\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "April 14, 2000"
+          ],
+          "answer": "4/14/00"
+        },
+        "Effective Date": {
+          "spans": [],
+          "answer": ""
+        },
+        "Expiration Date": {
+          "spans": [],
+          "answer": ""
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement shall be governed by, and construed and enforced in accordance with, the laws of the State of California and the laws of Hong Kong."
+          ],
+          "answer": "California; Hong Kong"
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [],
+          "answer": "No"
+        }
+      }
+    },
+    {
+      "contract_id": "PHREESIA,INC_05_28_2019-EX-10.18-STRATEGIC ALLIANCE AGREEMENT",
+      "filename": "PHREESIA,INC_05_28_2019-EX-10.18-STRATEGIC ALLIANCE AGREEMENT.PDF",
+      "txt_path": "data/raw/full_contract_txt/PHREESIA,INC_05_28_2019-EX-10.18-STRATEGIC ALLIANCE AGREEMENT.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_III/Strategic Alliance/PHREESIA,INC_05_28_2019-EX-10.18-STRATEGIC ALLIANCE AGREEMENT.PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "STRATEGIC ALLIANCE AGREEMENT"
+          ],
+          "answer": "STRATEGIC ALLIANCE AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "Phreesia, Inc.",
+            "the \"Company\" or \"Phreesia\"",
+            "Phreesia",
+            "Allscripts Healthcare, LLC",
+            "Allscripts",
+            "Company"
+          ],
+          "answer": "Allscripts Healthcare, LLC (\"Allscripts\"); Phreesia, Inc. (\"Company\", \"Phreesia\"); (Allscripts and the Company are sometimes referred to herein as a \u201cParty\u201d and collectively as the \u201cParties\u201d)"
+        },
+        "Agreement Date": {
+          "spans": [
+            "December 10, 2015"
+          ],
+          "answer": "12/10/15"
+        },
+        "Effective Date": {
+          "spans": [
+            "December 10, 2015"
+          ],
+          "answer": "12/10/15"
+        },
+        "Expiration Date": {
+          "spans": [
+            "The initial term of this Agreement commences on the Effective Date and will continue in effect until five (5) year(s) from such date (the \"Initial Term\") unless terminated earlier pursuant to Section 25."
+          ],
+          "answer": "12/10/20"
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement will be governed by and construed in accordance with the Laws of the State of Illinois applicable to agreements made and to be performed wholly within that State without regard to its conflicts of laws provisions."
+          ],
+          "answer": "Illinois"
+        },
+        "Renewal Term": {
+          "spans": [
+            "Unless this Agreement is terminated pursuant to Section 25, this Agreement will automatically renew for additional successive [***] terms (each a \"Renewal Term\" and together with the Initial Term, the \"Term\") unless and until either Party provides written notice of non-renewal to the other Party at least [***] prior to the end of the then-current Term."
+          ],
+          "answer": "successive []"
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [
+            "Unless this Agreement is terminated pursuant to Section 25, this Agreement will automatically renew for additional successive [***] terms (each a \"Renewal Term\" and together with the Initial Term, the \"Term\") unless and until either Party provides written notice of non-renewal to the other Party at least [***] prior to the end of the then-current Term."
+          ],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [
+            "Termination for Convenience. [***]."
+          ],
+          "answer": "Yes"
+        },
+        "Cap On Liability": {
+          "spans": [
+            "EXCEPT AS OTHERWISE SET FORTH IN SECTION 23.2, IN NO EVENT WILL ANY PARTY BE LIABLE UNDER THIS AGREEMENT FOR ANY LOST PROFITS OR FOR ANY CONSEQUENTIAL, INCIDENTAL, INDIRECT, EXEMPLARY, SPECIAL, OR PUNITIVE DAMAGES, REGARDLESS OF WHETHER SUCH PARTY HAS BEEN NOTIFIED OF THE POTENTIAL FOR SUCH DAMAGES, OR WHETHER SUCH DAMAGES WERE REASONABLY FORESEEABLE, OR WHETHER ANY CLAIM FOR RECOVERY IS BASED ON THEORIES OF CONTRACT, TORT, OR OTHERWISE.",
+            "The Company's obligations to provide defense and indemnity pursuant to this Section 22 will be reduced to the extent that the Claim or Loss was caused by (a) the Indemnified Person's creation of modifications to the Installed Software, Subscription Software Services, Developer App, Merchant Processing Services, Documentation, Company Marketing Materials, or Services, unless such modifications (i) were authorized in writing by the Company or were otherwise directed in writing or caused by the Indemnifying Party or (ii) were contemplated and permitted as a feature of any of the Installed Software or Subscription Software Services or Merchant Processing Services, and in each case solely to the extent such Claim would not have occurred but for such modifications; (b) the Indemnified Person's failure to use updates or corrections made available by the Indemnifying Party, but solely to the extent such Claim would not have occurred if such updates or corrections had been used; or (c) the operation of Allscripts' products or services or the combination or use of the Installed Software, Developer App, Subscription Software Services or Merchant Processing Services or Services in conjunction with Allscripts' products or services (unless directed in writing or caused by the Company), if such Claim would not have arisen but for such combination or use, and except to the extent arising from any combination performed by or on behalf of the Company in connection with the Services.",
+            "EXCEPT AS OTHERWISE SET FORTH IN SECTION 23.2, THE TOTAL CUMULATIVE LIABILITY OF EITHER PARTY FOR ANY AND ALL CLAIMS AND DAMAGES UNDER THIS AGREEMENT, WHETHER ARISING BY STATUTE, CONTRACT, TORT OR OTHERWISE, WILL NOT EXCEED THE FEES PAID BY ALLSCRIPTS TO COMPANY HEREUNDER DURING THE [***] PRECEDING THE EVENT GIVING RISE TO THE CLAIM."
+          ],
+          "answer": "Yes"
+        }
+      }
+    },
+    {
+      "contract_id": "PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement3",
+      "filename": "PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement3.pdf",
+      "txt_path": "data/raw/full_contract_txt/PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement3.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_I/Franchise/PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement3.pdf",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "SAMPLE OF NON-DISCLOSURE AND NON-COMPETITION AGREEMENT"
+          ],
+          "answer": "SAMPLE OF NON-DISCLOSURE AND NON-COMPETITION AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "Member",
+            "___________________________",
+            "Franchisee"
+          ],
+          "answer": "[] (\"Franchisee\"); [] (\"Member\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "this  _____ day of _________, 20___"
+          ],
+          "answer": "[]/[]/20[]"
+        },
+        "Effective Date": {
+          "spans": [],
+          "answer": ""
+        },
+        "Expiration Date": {
+          "spans": [],
+          "answer": ""
+        },
+        "Governing Law": {
+          "spans": [],
+          "answer": ""
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [],
+          "answer": "No"
+        }
+      }
+    },
+    {
+      "contract_id": "PlayboyEnterprisesInc_20090220_10-QA_EX-10.2_4091580_EX-10.2_Content License Agreement_ Marketing Agreement_ Sales-Purchase Agreement2",
+      "filename": "PlayboyEnterprisesInc_20090220_10-QA_EX-10.2_4091580_EX-10.2_Content License Agreement_ Marketing Agreement_ Sales-Purchase Agreement2.pdf",
+      "txt_path": "data/raw/full_contract_txt/PlayboyEnterprisesInc_20090220_10-QA_EX-10.2_4091580_EX-10.2_Content License Agreement_ Marketing Agreement_ Sales-Purchase Agreement2.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_I/License_Agreements/PlayboyEnterprisesInc_20090220_10-QA_EX-10.2_4091580_EX-10.2_Content License Agreement_ Marketing Agreement_ Sales-Purchase Agreement2.pdf",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "SUPPLIER/SUBCONTRACTOR CONTRACT"
+          ],
+          "answer": "SUPPLIER/SUBCONTRACTOR CONTRACT"
+        },
+        "Parties": {
+          "spans": [
+            "SUPPLIER",
+            "PLAYBOY.COM, INC.",
+            "PURCHASER"
+          ],
+          "answer": "Playboy.com, Inc. (\"Purchaser\"); Supplier"
+        },
+        "Agreement Date": {
+          "spans": [],
+          "answer": ""
+        },
+        "Effective Date": {
+          "spans": [],
+          "answer": ""
+        },
+        "Expiration Date": {
+          "spans": [],
+          "answer": ""
+        },
+        "Governing Law": {
+          "spans": [],
+          "answer": ""
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [],
+          "answer": "No"
+        }
+      }
+    },
+    {
+      "contract_id": "RMRGROUPINC_01_22_2020-EX-99.1-JOINT FILING AGREEMENT",
+      "filename": "RMRGROUPINC_01_22_2020-EX-99.1-JOINT FILING AGREEMENT.PDF",
+      "txt_path": "data/raw/full_contract_txt/RMRGROUPINC_01_22_2020-EX-99.1-JOINT FILING AGREEMENT.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_III/Joint Venture _ Filing/RMRGROUPINC_01_22_2020-EX-99.1-JOINT FILING AGREEMENT.PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "JOINT FILING AGREEMENT"
+          ],
+          "answer": "JOINT FILING AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "ABP TRUST",
+            "ADAM D. PORTNOY"
+          ],
+          "answer": "ABP TRUST; ADAM D. PORTNOY"
+        },
+        "Agreement Date": {
+          "spans": [
+            "January 22, 2020"
+          ],
+          "answer": "1/22/20"
+        },
+        "Effective Date": {
+          "spans": [],
+          "answer": ""
+        },
+        "Expiration Date": {
+          "spans": [],
+          "answer": ""
+        },
+        "Governing Law": {
+          "spans": [],
+          "answer": ""
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [],
+          "answer": "No"
+        }
+      }
+    },
+    {
+      "contract_id": "SPORTHALEYINC_09_29_1997-EX-10.2-10-ENDORSEMENT AGREEMENT",
+      "filename": "SPORTHALEYINC_09_29_1997-EX-10.2-10-ENDORSEMENT AGREEMENT.PDF",
+      "txt_path": "data/raw/full_contract_txt/SPORTHALEYINC_09_29_1997-EX-10.2-10-ENDORSEMENT AGREEMENT.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_III/Endorsement Agreement/SPORTHALEYINC_09_29_1997-EX-10.2-10-ENDORSEMENT AGREEMENT.PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "ENDORSEMENT AGREEMENT"
+          ],
+          "answer": "ENDORSEMENT AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "_________________",
+            "SPORT-HALEY, INC.",
+            "Professional",
+            "Company"
+          ],
+          "answer": "SPORT-HALEY, INC. (\"Company\"); __________ (\"Professional\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "this day of ___________________, 19__"
+          ],
+          "answer": "[]/[]/19[]"
+        },
+        "Effective Date": {
+          "spans": [
+            "this day of ___________________, 19__"
+          ],
+          "answer": "[]/[]/19[]"
+        },
+        "Expiration Date": {
+          "spans": [
+            "The term of this Agreement shall extend from the date of          execution hereof through and until _______, unless extended by written          agreement of the parties."
+          ],
+          "answer": ""
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement shall be construed and enforced in            accordance with, and governed by the laws of the State of Colorado           without regard to conflicts of laws principles."
+          ],
+          "answer": "Colorado"
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [],
+          "answer": "No"
+        }
+      }
+    },
+    {
+      "contract_id": "STAMPSCOMINC_06_24_1999-EX-10.18-SPONSORSHIP AGREEMENT",
+      "filename": "STAMPSCOMINC_06_24_1999-EX-10.18-SPONSORSHIP AGREEMENT.PDF",
+      "txt_path": "data/raw/full_contract_txt/STAMPSCOMINC_06_24_1999-EX-10.18-SPONSORSHIP AGREEMENT.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_II/Sponsorship/STAMPSCOMINC_06_24_1999-EX-10.18-SPONSORSHIP AGREEMENT.PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "Sponsorship Agreement"
+          ],
+          "answer": "Sponsorship Agreement"
+        },
+        "Parties": {
+          "spans": [
+            "Client",
+            "Intuit",
+            "Stamps.com Inc.",
+            "Intuit Inc."
+          ],
+          "answer": "Intuit Inc. (\"Intuit\"); Stamps.com Inc. (\"Client\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "14th day of May, 1999"
+          ],
+          "answer": "5/14/99"
+        },
+        "Effective Date": {
+          "spans": [
+            "14th day of May, 1999"
+          ],
+          "answer": "5/14/99"
+        },
+        "Expiration Date": {
+          "spans": [
+            "Unless otherwise terminated as specified in this Section 12, the      ----      term of this Agreement shall begin on the Effective Date and will not end      until the later of (a) twelve (12) months from the Launch Date; or (2) the      date Intuit displays a total of 176,717,916 Impressions in accordance with      the terms set forth herein (\"Term\")."
+          ],
+          "answer": ""
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement and the performance of<omitted>the parties under this Agreement shall be governed by and construed in      accordance with the laws of the State of California, U.S.A., except that      body of law concerning conflicts of laws."
+          ],
+          "answer": "California"
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [
+            "THE LIABILITY OF EITHER PARTY FOR DAMAGES OR ALLEGED DAMAGES      HEREUNDER (EXCEPT UNDER SECTIONS 15 AND 16), WHETHER IN CONTRACT, TORT OR      ANY OTHER LEGAL THEORY, IS LIMITED TO, AND WILL NOT EXCEED, THE AMOUNTS TO      BE PAID BY CLIENT TO INTUIT HEREUNDER.",
+            "EXCEPT UNDER SECTIONS 15 AND 16, IN NO EVENT WILL EITHER PARTY BE LIABLE TO      THE OTHER FOR ANY SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES, WHETHER<omitted>BASED ON BREACH OF CONTRACT, TORT (INCLUDING NEGLIGENCE) OR OTHERWISE,      WHETHER OR NOT THAT PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH      DAMAGE."
+          ],
+          "answer": "Yes"
+        }
+      }
+    },
+    {
+      "contract_id": "ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement1",
+      "filename": "ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement1.pdf",
+      "txt_path": "data/raw/full_contract_txt/ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement1.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_I/Distributor/ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement1.pdf",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "NONEXCLUSIVE VALUE ADDED DISTRIBUTOR AGREEMENT"
+          ],
+          "answer": "NONEXCLUSIVE VALUE ADDED DISTRIBUTOR AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "Cisco",
+            "ScanSource, Inc.",
+            "Distributor",
+            "Cisco Systems, Inc."
+          ],
+          "answer": "ScanSource, Inc. (\"Distributor\"); Cisco Systems, Inc. (\"Cisco\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "January 22, 2007"
+          ],
+          "answer": "1/22/07"
+        },
+        "Effective Date": {
+          "spans": [
+            "January 22, 2007",
+            "the date last written below (\"the Effective Date\")"
+          ],
+          "answer": "1/22/07"
+        },
+        "Expiration Date": {
+          "spans": [
+            "This Agreement shall commence on the Effective Date and continue thereafter for a period of two (2) years, unless extended by written agreement of both parties or sooner terminated as set forth below."
+          ],
+          "answer": "1/22/09"
+        },
+        "Governing Law": {
+          "spans": [
+            "The validity, interpretation, and performance of this Agreement shall be controlled by and construed under the laws of the State of New York, United States of America, as if performed wholly within the state and without giving effect to the principles of conflicts of law, and the state and federal courts of California shall have jurisdiction over any claim arising under this Agreement."
+          ],
+          "answer": "New York"
+        },
+        "Renewal Term": {
+          "spans": [
+            "Without prejudice to either party's right to terminate this Agreement as set forth in sub\u200b sections 18.2 to 18.5 below, Cisco may, by written notice to Distributor, given at least thirty (30) days prior to the end of the then-current term of the Agreement, extend the term of the Agreement for the period set forth in such notice, up to a maximum of one (1) year beyond the then- current expiration date."
+          ],
+          "answer": "1 year"
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [
+            "Either party may terminate this Agreement, without cause, by giving the other party [*****] days prior written notice."
+          ],
+          "answer": "Yes"
+        },
+        "Cap On Liability": {
+          "spans": [
+            "DISTRIBUTOR'S SOLE AND EXCLUSIVE REMEDIES IN THE EVENT OF ANY SUCH INFRINGEMENT, MISAPPROPRIATION OR ANY CLAIM THEREOF SHALL BE AS SET FORTH IN SECTION 15 OF THIS AGREEMENT (\"PATENT AND COPYRIGHT INFRINGEMENT\").",
+            "DISTRIBUTOR AGREES THAT, IN THE EVENT OF ANY TERMINATION OF THIS AGREEMENT, IT SHALL HAVE NO RIGHTS TO DAMAGES OR INDEMNIFICATION OF ANY NATURE, SPECIFICALLY INCLUDING COMMERCIAL SEVERANCE PAY, WHETHER BY WAY OF LOSS OF FUTURE PROFITS, EXPENDITURES FOR PROMOTION OF ANY PRODUCT, OR OTHER COMMITMENTS IN CONNECTION WITH THE BUSINESS AND GOOD WILL OF DISTRIBUTOR.",
+            "NOTWITHSTANDING ANYTHING ELSE IN THIS AGREEMENT TO THE CONTRARY, AND EXCEPT FOR LIABILITY ARISING OUT OF DISTRIBUTOR'S BREACH OF SECTION 9 (PROPRIETARY RIGHTS AND SOFTWARE LICENSING) OR EXHIBIT C (SOFTWARE LICENSE AGREEMENT), OR AMOUNTS DUE FOR PRODUCTS AND SERVICES PURCHASED WITH RESPECT TO THE PAYMENT OF WHICH NO BONA FIDE DISPUTE EXISTS, ALL LIABILITY OF EACH PARTY, INCLUDING EACH PARTY'S AFFILIATES, OFFICERS, DIRECTORS, EMPLOYEES, AGENTS AND SUPPLIERS COLLECTIVELY, FOR CLAIMS ARISING UNDER THIS AGREEMENT OR OTHERWISE HOWSOEVER ARISING SHALL BE LIMITED SEPARATELY FOR PRODUCTS AND SERVICES PURCHASES TO THE GREATER OF I) [*****] OR (ll)THE MONEY PAID TO CISCO FOR PRODUCTS OR FOR SERVICES, SEPARATELY AND AS APPLICABLE, UNDER THIS AGREEMENT DURING THE [*****] PERIOD PRECEDING THE EVENT OR CIRCUMSTANCES FIRST GIVING RISE TO SUCH LIABILITY.",
+            "This Section states the entire obligation of Cisco and its suppliers, and the exclusive remedy of Distributor, in respect of any infringement or alleged infringement of any intellectual property rights or proprietary rights.",
+            "Notwithstanding any other provision hereof, Cisco's sole and exclusive warranty and obligation with respect to the Products sold hereunder are set forth in Cisco's Limited Warranty Statement delivered with the Product.",
+            "EXCEPT FOR LIABILITY ARISING OUT OF OR IN CONNECTION WITH DISTRIBUTOR'S BREACH OF SECTION 9 (PROPRIETARY RIGHTS AND SOFTWARE LICENSING) OR EXHIBIT C (SOFTWARE LICENSE AGREEMENT), IN NO EVENT SHALL EITHER PARTY, ITS RESPECTIVE AFFILIATES, OFFICERS, DIRECTORS, EMPLOYEES, AGENTS OR SUPPLIERS BE LIABLE FOR ANY SPECIAL, INCIDENTAL,<omitted>INDIRECT OR CONSEQUENTIAL DAMAGES, OR LOST REVENUE, LOST PROFITS, OR LOST OR DAMAGED DATA, WHETHER ARISING IN CONTRACT, TORT (INCLUDING NEGLIGENCE), OR OTHERWISE, EVEN IF SUCH PARTY HAS BEEN INFORMED OF THE POSSIBILITY THEREOF."
+          ],
+          "answer": "Yes"
+        }
+      }
+    },
+    {
+      "contract_id": "Sonos, Inc. - Manufacturing Agreement ",
+      "filename": "Sonos, Inc. - Manufacturing Agreement .PDF",
+      "txt_path": "data/raw/full_contract_txt/Sonos, Inc. - Manufacturing Agreement .txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_III/Manufacturing/Sonos, Inc. - Manufacturing Agreement .PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "Manufacturing Agreement"
+          ],
+          "answer": "Manufacturing Agreement"
+        },
+        "Parties": {
+          "spans": [
+            "Sonos, Inc.",
+            "IAC",
+            "Sonos",
+            "Inventec Appliances Corporation"
+          ],
+          "answer": "Sonos, Inc. (\"Sonos\"); Inventec Appliances Corporation (\"IAC\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "September 4, 2014"
+          ],
+          "answer": "9/4/14"
+        },
+        "Effective Date": {
+          "spans": [
+            "September 4, 2014"
+          ],
+          "answer": "9/4/14"
+        },
+        "Expiration Date": {
+          "spans": [
+            "Unless terminated earlier as provided herein, this Agreement shall terminate on the date three (3) years from the Effective Date."
+          ],
+          "answer": "9/4/17"
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement shall be governed by the law of California, U.S.A. and the arbitrators shall apply California law to the merits of any dispute or claim, without reference to conflict of law principles."
+          ],
+          "answer": "California"
+        },
+        "Renewal Term": {
+          "spans": [
+            "This Agreement shall be automatically renewed for additional successive one (1) year periods, unless written notice of non-renewal is received no later than six (6) months prior to the expiration of the then current term."
+          ],
+          "answer": "successive 1 year"
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [
+            "This Agreement shall be automatically renewed for additional successive one (1) year periods, unless written notice of non-renewal is received no later than six (6) months prior to the expiration of the then current term."
+          ],
+          "answer": "6 months"
+        },
+        "Termination For Convenience": {
+          "spans": [
+            "Either Party may terminate this Agreement hereunder for any reason at its convenience upon one hundred eighty (180) days prior written notice."
+          ],
+          "answer": "Yes"
+        },
+        "Cap On Liability": {
+          "spans": [
+            "In such case, Sonos' sole liability shall be limited to payment of the amount due under this Agreement, all the Component(s) procured by IAC, and any finished and work-in-process Products provided such Components and Products liabilities were incurred in compliance with this Agreement.",
+            "EXCEPT IN THE EVENT OF A VIOLATION OF SECTION 3 (OWNERSHIP; GRANT OF RIGHTS: TRADEMARKS USAGE), OR FOR EACH PARTY'S OBLIGATIONS UNDER SECTION 11 (INDEMNITY), OR BREACH OF SECTION 12 (CONFIDENTIALITY), IN NO EVENT SHALL EITHER PARTY'S TOTAL LIABILITY ARISING OUT OF OR RELATED TO THIS AGREEMENT EXCEED THE AMOUNTS PAID BY SONOS FOR THE PRODUCTS IN THE [*] PERIOD IMMEDIATELY PRECEDING THE EVENT GIVING RISE TO THE LIABILITY. THIS SECTION DOES NOT LIMIT EITHER PARTY'S LIABILITY FOR PERSONAL INJURY, DEATH, OR DAMAGE TO TANGIBLE PROPERTY.",
+            "EXCEPT IN THE EVENT OF A VIOLATION OF SECTION 3 (OWNERSHIP; GRANT OF RIGHTS: TRADEMARKS USAGE), OR FOR EACH PARTY'S OBLIGATIONS UNDER SECTION 11 (INDEMNITY), OR BREACH OF SECTION 12 (CONFIDENTIALITY), UNDER NO CIRCUMSTANCES WILL EITHER PARTY BE LIABLE TO THE OTHER UNDER ANY CONTRACT, STRICT LIABILITY, NEGLIGENCE OR OTHER LEGAL OR EQUITABLE THEORY, FOR ANY INCIDENTAL OR CONSEQUENTIAL DAMAGES OR LOST PROFITS IN CONNECTION WITH THE SUBJECT MATTER OF THIS AGREEMENT.",
+            "In any event, the maximum Sonos liability for such cancellation or reduction will be limited to [*], provided that [*]."
+          ],
+          "answer": "Yes"
+        }
+      }
+    },
+    {
+      "contract_id": "StaarSurgicalCompany_20180801_10-Q_EX-10.37_11289449_EX-10.37_Distributor Agreement",
+      "filename": "StaarSurgicalCompany_20180801_10-Q_EX-10.37_11289449_EX-10.37_Distributor Agreement.pdf",
+      "txt_path": "data/raw/full_contract_txt/StaarSurgicalCompany_20180801_10-Q_EX-10.37_11289449_EX-10.37_Distributor Agreement.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_I/Distributor/StaarSurgicalCompany_20180801_10-Q_EX-10.37_11289449_EX-10.37_Distributor Agreement.pdf",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "DISTRIBUTORSHIP AGREEMENT"
+          ],
+          "answer": "DISTRIBUTORSHIP AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "STAAR",
+            "Distributor",
+            "STAAR SURGICAL AG"
+          ],
+          "answer": "STARAR SURGICAL AG (\"STAAR\"); Distributor (\"Distributor\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "____________"
+          ],
+          "answer": ""
+        },
+        "Effective Date": {
+          "spans": [
+            "____________"
+          ],
+          "answer": ""
+        },
+        "Expiration Date": {
+          "spans": [
+            "The term of this Agreement shall commence on the Effective Date and terminate in _____________, on _____________, unless terminated earlier pursuant to the terms of this Agreement; provided, however, that this Agreement may be renewed for successive one (1) year periods if STAAR and Distributor expressly agree in writing and in their sole discretion to renew this Agreement prior to the foregoing termination date or any successive renewal term."
+          ],
+          "answer": ""
+        },
+        "Governing Law": {
+          "spans": [
+            "This Agreement, which is in English, shall be governed by and construed in accordance with the laws of the State of California without regard to the conflicts of laws principles thereof."
+          ],
+          "answer": "California"
+        },
+        "Renewal Term": {
+          "spans": [
+            "The term of this Agreement shall commence on the Effective Date and terminate in _____________, on _____________, unless terminated earlier pursuant to the terms of this Agreement; provided, however, that this Agreement may be renewed for successive one (1) year periods if STAAR and Distributor expressly agree in writing and in their sole discretion to renew this Agreement prior to the foregoing termination date or any successive renewal term."
+          ],
+          "answer": "successive 1 year"
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [
+            "Notwithstanding the provisions of Section 3 above, either party shall have the right to terminate this Agreement, without cause, upon no less than ninety (90) days' prior written notice to the other party."
+          ],
+          "answer": "Yes"
+        },
+        "Cap On Liability": {
+          "spans": [
+            "To the maximum extent permitted by applicable law, the exclusive remedy for breach of the Warranty shall be, at STAAR's option, the repair or replacement, at STAAR's expense, of the non-conforming Product; provided that Distributor notifies STAAR of the non-conformity and returns the non-conforming Product within the Warranty Period.",
+            ". Without limiting the generality of the foregoing, upon any termination of this Agreement by either Party in accordance with its terms (or otherwise), in no event shall STAAR be required to pay to Distributor any \"good will\" or other payment of any nature or kind based on the sales, business development or other activities of Distributor during the term of this Agreement.",
+            "EXCEPT FOR EACH PARTY'S CONFIDENTIALITY OBLIGATIONS SET FORTH IN SECTION 12 AND INDEMNIFICATION OBLIGATIONS SET FORTH IN THIS SECTION 13, WITHOUT LIMITING ANY RIGHT DISTRIBUTOR MAY HAVE UNDER LOCAL STATUTES THAT CANNOT BE EXCLUDED, RESTRICTED OR MODIFIED, NEITHER PARTY SHALL BE LIABLE FOR ANY INDIRECT, INCIDENTAL, CONSEQUENTIAL, PUNITIVE OR SPECIAL DAMAGES, OR FOR DAMAGES DUE TO LOSS OF PROFITS, LOSS OF BUSINESS, LOSS OF USE OR DATA, OR INTERRUPTION OF BUSINESS, EVEN IF SUCH PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.",
+            "Without limiting the above, and to the maximum extent permitted by applicable law, Distributor's sole remedy in contract or in tort (including in negligence) and STAAR's liability shall be limited to the repair or replacement of any Product which is returned to and found to be defective or non-conforming by STAAR."
+          ],
+          "answer": "Yes"
+        }
+      }
+    },
+    {
+      "contract_id": "VALENCETECHNOLOGYINC_02_14_2003-EX-10-JOINT VENTURE CONTRACT",
+      "filename": "VALENCETECHNOLOGYINC_02_14_2003-EX-10-JOINT VENTURE CONTRACT.PDF",
+      "txt_path": "data/raw/full_contract_txt/VALENCETECHNOLOGYINC_02_14_2003-EX-10-JOINT VENTURE CONTRACT.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_I/Joint Venture/VALENCETECHNOLOGYINC_02_14_2003-EX-10-JOINT VENTURE CONTRACT.PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "JOINT VENTURE CONTRACT"
+          ],
+          "answer": "JOINT VENTURE CONTRACT"
+        },
+        "Parties": {
+          "spans": [
+            "Party A",
+            "Baoding Fengfan Group Limited Liability Company",
+            "Valence Technology, Inc.",
+            "Party B"
+          ],
+          "answer": "Baoding Fengfan Group Limited Liability Company (\"Party A\"); Valence Technology, Inc. (\"Party B\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "November 8, 2002"
+          ],
+          "answer": "11/8/02"
+        },
+        "Effective Date": {
+          "spans": [
+            "\"Effective Date\" means the effective date of this Contract, which shall be the date on which this Contract and the Articles of Association have been approved by the Examination and Approval Authority.",
+            "This Contract shall take effect after it is approved by the Examination and Approval Authority."
+          ],
+          "answer": ""
+        },
+        "Expiration Date": {
+          "spans": [
+            "The Contract Term shall extend for a period of fifty (50) years."
+          ],
+          "answer": ""
+        },
+        "Governing Law": {
+          "spans": [
+            "The formation, validity, interpretation and implementation of this Contract, and any disputes arising under this Contract, shall be governed by the published laws of the People's Republic of China."
+          ],
+          "answer": "People's Republic of China"
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [],
+          "answer": "No"
+        }
+      }
+    },
+    {
+      "contract_id": "VEONEER,INC_02_21_2020-EX-10.11-JOINT VENTURE AGREEMENT",
+      "filename": "VEONEER,INC_02_21_2020-EX-10.11-JOINT VENTURE AGREEMENT.PDF",
+      "txt_path": "data/raw/full_contract_txt/VEONEER,INC_02_21_2020-EX-10.11-JOINT VENTURE AGREEMENT.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_I/Joint Venture/VEONEER,INC_02_21_2020-EX-10.11-JOINT VENTURE AGREEMENT.PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "AMENDMENT AND TERMINATION OF JOINT VENTURE AGREEMENT"
+          ],
+          "answer": "AMENDMENT AND TERMINATION \n\nOF \n\nJOINT VENTURE AGREEMENT"
+        },
+        "Parties": {
+          "spans": [
+            "Zhongshan Nissin Industry Co., Ltd.",
+            "Nissin Kogyo Holdings",
+            "Nissin",
+            "\"NBZ\" and together with Nissin and Nissin Holding, the \"Nissin Parties\"",
+            "\"Veoneer US\" and together with Veoneer AB, the \"Veoneer Parties\"",
+            "Nissin Kogyo Co., Ltd.",
+            "\"Nissin Holding\")",
+            "Veoneer AB",
+            "Veoneer US, Inc.",
+            "USA, Inc."
+          ],
+          "answer": "Veoneer AB (\u201cVeoneerAB\u201d); Veoneer US, Inc. (\u201cVeoneer US\", and together with Veoneer AB, the \u201cVeoneer Parties\u201d); Nissin Kogyo Co., Ltd. (\u201cNissin\u201d); Nissin Kogyo Holdings USA, Inc. (\u201cNissinHolding\u201d); Zhongshan Nissin Industry Co., Ltd. (\u201cNBZ\u201d, and together with Nissin andNissin Holding, the \u201cNissin Parties\u201d)"
+        },
+        "Agreement Date": {
+          "spans": [
+            "October 30, 2019"
+          ],
+          "answer": "10/30/19"
+        },
+        "Effective Date": {
+          "spans": [
+            "October 30, 2019",
+            "This Amendment shall only become effective upon the VNBJ Closing with respect to Article 1.1 and the VNBZ Closing with respect to Article 1.2, and shall terminate without any force or effect in the event that the VNBJ SPA and the VNBZ SPA are terminated in accordance with the terms thereof."
+          ],
+          "answer": "10/30/19"
+        },
+        "Expiration Date": {
+          "spans": [
+            "This Amendment shall only become effective upon the VNBJ Closing with respect to Article 1.1 and the VNBZ Closing with respect to Article 1.2, and shall terminate without any force or effect in the event that the VNBJ SPA and the VNBZ SPA are terminated in accordance with the terms thereof."
+          ],
+          "answer": ""
+        },
+        "Governing Law": {
+          "spans": [
+            "This Amendment shall be governed by and construed in accordance with the laws of Japan."
+          ],
+          "answer": "Japan"
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [],
+          "answer": "No"
+        }
+      }
+    },
+    {
+      "contract_id": "WELLSFARGOMORTGAGEBACKEDSECURITIES2006-6TRUST_05_11_2006-EX-10.3-Yield Maintenance Agreement",
+      "filename": "WELLSFARGOMORTGAGEBACKEDSECURITIES2006-6TRUST_05_11_2006-EX-10.3-Yield Maintenance Agreement.PDF",
+      "txt_path": "data/raw/full_contract_txt/WELLSFARGOMORTGAGEBACKEDSECURITIES2006-6TRUST_05_11_2006-EX-10.3-Yield Maintenance Agreement.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_II/Maintenance/WELLSFARGOMORTGAGEBACKEDSECURITIES2006-6TRUST_05_11_2006-EX-10.3-Yield Maintenance Agreement.PDF",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "Yield Maintenance Agreement"
+          ],
+          "answer": "Yield Maintenance Agreement"
+        },
+        "Parties": {
+          "spans": [
+            "Wells Fargo Bank",
+            "on behalf of Wells Fargo Mortgage Backed Securities 2006-6 Trust",
+            "Counterparty",
+            "UBS AG",
+            "Wells Fargo Mortgage Backed Securities 2006-6 Trust"
+          ],
+          "answer": "Wells Fargo Bank on behalf of Wells Fargo Mortgage Backed Securities 2006-6 Trust (\"Counterparty\"); UBS AG (\"UBS AG\")"
+        },
+        "Agreement Date": {
+          "spans": [
+            "27 April 2006"
+          ],
+          "answer": "4/27/06"
+        },
+        "Effective Date": {
+          "spans": [
+            "01 April 2006"
+          ],
+          "answer": "4/1/06"
+        },
+        "Expiration Date": {
+          "spans": [
+            "1 April 2009"
+          ],
+          "answer": "4/1/09"
+        },
+        "Governing Law": {
+          "spans": [
+            "The parties to this Agreement hereby agree that the law         of the State of New York shall govern their rights and duties in whole         without regard to the conflict of law provisions thereof (other than New         York General Obligations Law Sections 5-1401 and 5-1402)."
+          ],
+          "answer": "New York"
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [
+            "Notwithstanding any provision herein or in the ISDA Form         to the contrary, the obligations of Counterparty hereunder are limited         recourse obligations of Counterparty, payable solely from the Trust         Estate (as defined in the Pooling and Servicing Agreement) and the         proceeds thereof to satisfy Counterparty's obligations hereunder."
+          ],
+          "answer": "Yes"
+        }
+      }
+    },
+    {
+      "contract_id": "WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT - Intellectual Property Rights                 Confidentiality and Non-Use Obligations Agreement",
+      "filename": "WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT - Intellectual Property Rights                 Confidentiality and Non-Use Obligations Agreement.pdf",
+      "txt_path": "data/raw/full_contract_txt/WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT - Intellectual Property Rights                 Confidentiality and Non-Use Obligations Agreement.txt",
+      "pdf_path": "data/raw/full_contract_pdf/Part_II/Endorsement/WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT - Intellectual Property Rights                 Confidentiality and Non-Use Obligations Agreement.pdf",
+      "ground_truth": {
+        "Document Name": {
+          "spans": [
+            "Intellectual Property Rights Confidentiality and Non-Use Obligations Agreement"
+          ],
+          "answer": "Intellectual Property Rights                 Confidentiality and Non-Use Obligations Agreement"
+        },
+        "Parties": {
+          "spans": [
+            "SQUARE TWO GOLF INC.",
+            "Recipient",
+            "KATHY WHITWORTH",
+            "Company"
+          ],
+          "answer": "SQUARE TWO GOLF INC. (\"Company\"); KATHY WHITWORTH (\"Professional\")"
+        },
+        "Agreement Date": {
+          "spans": [],
+          "answer": ""
+        },
+        "Effective Date": {
+          "spans": [],
+          "answer": ""
+        },
+        "Expiration Date": {
+          "spans": [],
+          "answer": ""
+        },
+        "Governing Law": {
+          "spans": [],
+          "answer": ""
+        },
+        "Renewal Term": {
+          "spans": [],
+          "answer": ""
+        },
+        "Notice Period To Terminate Renewal": {
+          "spans": [],
+          "answer": ""
+        },
+        "Termination For Convenience": {
+          "spans": [],
+          "answer": "No"
+        },
+        "Cap On Liability": {
+          "spans": [],
+          "answer": "No"
+        }
+      }
+    }
+  ]
+}

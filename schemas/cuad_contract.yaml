@@ -1,0 +1,144 @@
+# DocForge Schema Profile: CUAD Commercial Contract (10-Category Benchmark)
+schema_name: cuad_contract
+version: "1.0"
+description: >
+  Representative 10-category CUAD extraction profile balancing structured
+  contract metadata (6 fields) with complex legal risk/renewal clauses (4 fields).
+  All non-null extractions must be grounded in verbatim spans from the source text.
+
+grounding:
+  require_verbatim_span: true
+  null_representation: null
+
+fields:
+  # --- Structured Metadata (6) ---
+  - key: document_name
+    cuad_column: "Document Name"
+    category_group: metadata
+    type: string
+    nullable: true
+    multi_span: false
+    eval_strategy: token_jaccard
+    match_threshold: 0.6
+    description: "The title or formal name of the contract as stated in the document header."
+    extraction_guidance: >
+      Extract the exact verbatim title of the agreement (e.g., 'MARKETING AFFILIATE AGREEMENT').
+      Return null if no title is present.
+
+  - key: parties
+    cuad_column: "Parties"
+    category_group: metadata
+    type: list[string]
+    nullable: true
+    multi_span: true
+    eval_strategy: token_jaccard
+    match_threshold: 0.5
+    description: "The legal entities or individuals entering into the contract, including defined short names."
+    extraction_guidance: >
+      Extract each contracting party's verbatim name and defined alias spans as listed in the
+      preamble or signature block. Return null or [] if not identifiable.
+
+  - key: agreement_date
+    cuad_column: "Agreement Date"
+    category_group: metadata
+    type: string
+    nullable: true
+    multi_span: false
+    eval_strategy: token_jaccard
+    match_threshold: 0.6
+    description: "The date the contract was entered into or executed."
+    extraction_guidance: >
+      Extract the exact verbatim date phrase (e.g., 'May 8, 2014' or '8th day of May 2014').
+      Return null if omitted.
+
+  - key: effective_date
+    cuad_column: "Effective Date"
+    category_group: metadata
+    type: string
+    nullable: true
+    multi_span: false
+    eval_strategy: token_jaccard
+    match_threshold: 0.5
+    description: "The date or triggering condition on which the contract becomes effective."
+    extraction_guidance: >
+      Extract the verbatim effective date or commencement clause. Do not confuse with
+      Agreement Date unless the text explicitly states they are the same. Return null if absent.
+
+  - key: expiration_date
+    cuad_column: "Expiration Date"
+    category_group: metadata
+    type: string
+    nullable: true
+    multi_span: false
+    eval_strategy: token_jaccard
+    match_threshold: 0.5
+    description: "The date or term duration on which the initial contract term expires."
+    extraction_guidance: >
+      Extract the verbatim expiration date or initial term duration clause (e.g., 'three (3) years
+      from the Effective Date'). Return null if perpetual or unstated.
+
+  - key: governing_law
+    cuad_column: "Governing Law"
+    category_group: metadata
+    type: string
+    nullable: true
+    multi_span: false
+    eval_strategy: token_jaccard
+    match_threshold: 0.5
+    description: "The state, country, or jurisdiction whose laws govern the contract."
+    extraction_guidance: >
+      Extract the verbatim governing law / choice-of-law clause or jurisdiction span.
+      Return null if no governing law provision is present.
+
+  # --- Complex Legal Clauses (4) ---
+  - key: renewal_term
+    cuad_column: "Renewal Term"
+    category_group: legal_clause
+    type: list[string]
+    nullable: true
+    multi_span: true
+    eval_strategy: token_jaccard
+    match_threshold: 0.45
+    description: "The renewal period or automatic/optional renewal mechanism after the initial term."
+    extraction_guidance: >
+      Extract verbatim sentences or clauses specifying whether and for how long the agreement
+      renews (e.g., automatic one-year renewals). Return null if no renewal provision exists.
+
+  - key: notice_period_to_terminate_renewal
+    cuad_column: "Notice Period To Terminate Renewal"
+    category_group: legal_clause
+    type: list[string]
+    nullable: true
+    multi_span: true
+    eval_strategy: token_jaccard
+    match_threshold: 0.45
+    description: "The advance notice period required to prevent automatic renewal."
+    extraction_guidance: >
+      Extract the verbatim notice period clause for non-renewal (e.g., 'at least sixty (60) days
+      prior written notice before the end of the then-current term'). Return null if absent.
+
+  - key: termination_for_convenience
+    cuad_column: "Termination For Convenience"
+    category_group: legal_clause
+    type: list[string]
+    nullable: true
+    multi_span: true
+    eval_strategy: token_jaccard
+    match_threshold: 0.45
+    description: "Whether a party may terminate the contract without cause (for convenience) and under what notice."
+    extraction_guidance: >
+      Extract verbatim clauses granting either or both parties the right to terminate without
+      cause or for convenience. Return null if termination is only permitted for cause/breach.
+
+  - key: cap_on_liability
+    cuad_column: "Cap On Liability"
+    category_group: legal_clause
+    type: list[string]
+    nullable: true
+    multi_span: true
+    eval_strategy: token_jaccard
+    match_threshold: 0.45
+    description: "Limitation or cap on the maximum monetary liability of a party under the agreement."
+    extraction_guidance: >
+      Extract verbatim clauses limiting or capping aggregate liability (e.g., fees paid in the
+      prior 12 months or a fixed dollar cap). Return null if liability is uncapped or unstated.
