@@ -1,0 +1,17 @@
+# OS & editor
+.DS_Store
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Raw dataset & run artifacts (too large / generated locally)
+data/raw/
+data/results/
+*.log
