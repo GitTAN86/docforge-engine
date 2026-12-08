@@ -6,8 +6,8 @@ default_provider: local_vllm
 
 defaults:
   temperature: 0.0
-  max_tokens: 2048
-  timeout_s: 120
+  max_tokens: 4096
+  timeout_s: 300
   max_retries: 3
   retry_backoff_s: 2.0
 
@@ -29,10 +29,11 @@ providers:
     base_url: "${OLLAMA_BASE_URL:-http://localhost:11434/v1}"
     api_key_env: "OLLAMA_API_KEY"
     api_key_fallback: "ollama"
-    default_model: "qwen2.5:14b"
-    vlm_model: "qwen2.5vl:7b"
+    default_model: "qwen3-vl:4b"
+    vlm_model: "qwen3-vl:4b"
     supports_structured_outputs: true
     supports_vision: true
+    reasoning_effort: "none"
 
   cloud_openai:
     description: "OpenAI Cloud API"
